@@ -1,0 +1,24 @@
+.header {
+  padding: var(--sk-space-16) 0 var(--sk-space-10);
+}
+
+.header :global(.sk-lead) {
+  margin-top: var(--sk-space-4);
+}
+
+.group {
+  padding-bottom: var(--sk-space-16);
+}
+
+.group h2 {
+  margin-bottom: var(--sk-space-6);
+}
+
+@media (max-width: 996px) {
+  .header {
+    padding: var(--sk-space-10) 0 var(--sk-space-8);
+  }
+  .group {
+    padding-bottom: var(--sk-space-12);
+  }
+}

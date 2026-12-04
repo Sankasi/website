@@ -59,13 +59,15 @@ const config: Config = {
         height: 32,
       },
       items: [
+        {to: '/features', label: 'Features', position: 'left'},
+        {to: '/screenshots', label: 'Screenshots', position: 'left'},
         {
           type: 'docSidebar',
           sidebarId: 'docsSidebar',
           position: 'left',
           label: 'Docs',
         },
-        {to: '/download', label: 'Download', position: 'left'},
+        {to: '/download', label: 'Build status', position: 'right'},
         {
           href: 'https://github.com/Sankasi',
           label: 'GitHub',
@@ -77,23 +79,25 @@ const config: Config = {
       style: 'light',
       links: [
         {
-          title: 'Docs',
+          title: 'Explore',
           items: [
-            {label: 'Introduction', to: '/docs/intro'},
-            {label: 'Install', to: '/docs/install'},
+            {label: 'Features', to: '/features'},
+            {label: 'Screenshots', to: '/screenshots'},
+            {label: 'Docs', to: '/docs/intro'},
             {label: 'FAQ', to: '/docs/faq'},
           ],
         },
         {
           title: 'Project',
           items: [
+            {label: 'Build status', to: '/download'},
             {label: 'Contributing', to: '/docs/contributing'},
             {label: 'Trademark policy', to: '/docs/trademark'},
             {label: 'GitHub', href: 'https://github.com/Sankasi'},
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} The Sankasi OS project. Code licensed under Apache-2.0. “Sankasi” and the Sankasi logo are trademarks.`,
+      copyright: `© ${new Date().getFullYear()} The Sankasi OS project. Code licensed under Apache-2.0. Sankasi and the Sankasi logo are trademarks.`,
     },
     prism: {
       theme: prismThemes.github,
