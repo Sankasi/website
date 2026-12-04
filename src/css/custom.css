@@ -1,0 +1,71 @@
+/*
+ * Sankasi OS website theme.
+ * Brand colours come from the ribbon-knot logo: cyan -> blue -> green.
+ * Flat surfaces, no gloss.
+ */
+
+:root {
+  --sk-cyan: #1fb8dc;
+  --sk-blue: #1f6fd6;
+  --sk-green: #2fbf71;
+
+  --ifm-color-primary: #1f6fd6;
+  --ifm-color-primary-dark: #1c64c1;
+  --ifm-color-primary-darker: #1a5fb6;
+  --ifm-color-primary-darkest: #164e96;
+  --ifm-color-primary-light: #337ddc;
+  --ifm-color-primary-lighter: #3e84de;
+  --ifm-color-primary-lightest: #5e98e3;
+
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ifm-heading-font-weight: 600;
+  --ifm-global-radius: 10px;
+  --ifm-code-font-size: 95%;
+  --ifm-navbar-shadow: none;
+  --ifm-background-color: #fbfcfd;
+  --ifm-footer-background-color: #f2f5f8;
+
+  --sk-card-bg: #ffffff;
+  --sk-card-border: #e3e8ee;
+  --sk-muted: #5b6673;
+  --docusaurus-highlighted-code-line-bg: rgba(31, 111, 214, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #5ca8f0;
+  --ifm-color-primary-dark: #3f98ed;
+  --ifm-color-primary-darker: #3090ec;
+  --ifm-color-primary-darkest: #1477d6;
+  --ifm-color-primary-light: #79b8f3;
+  --ifm-color-primary-lighter: #88c0f4;
+  --ifm-color-primary-lightest: #b3d7f8;
+
+  --ifm-background-color: #12161b;
+  --ifm-footer-background-color: #0e1216;
+  --ifm-navbar-background-color: #12161b;
+
+  --sk-card-bg: #181d23;
+  --sk-card-border: #262d36;
+  --sk-muted: #9aa5b1;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.08);
+}
+
+.navbar {
+  border-bottom: 1px solid var(--sk-card-border);
+}
+
+.footer--light {
+  border-top: 1px solid var(--sk-card-border);
+}
+
+.footer__copyright {
+  font-size: 0.85rem;
+  color: var(--sk-muted);
+}
+
+.sk-note {
+  border: 1px solid var(--sk-card-border);
+  background: var(--sk-card-bg);
+  border-radius: var(--ifm-global-radius);
+  padding: 1rem 1.25rem;
+}
