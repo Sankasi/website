@@ -30,7 +30,6 @@ export const screens: Record<string, Screen> = Object.fromEntries(
     s('launcher-detail', 'App launcher detail', 'Close-up of the app launcher: search field, app grid and a row of recent apps.', 600, 374, 'Desktop', 400),
     s('calendar', 'Calendar panel', 'The calendar panel opened from the clock in the top bar, showing December with week numbers.', 1600, 900, 'Desktop'),
     s('notifications', 'Notification centre', 'The notification centre open on the right of the desktop.', 1600, 900, 'Desktop'),
-    s('notifications-detail', 'Notification centre detail', 'Close-up of the notification centre with Do Not Disturb, grouped notifications and an updates card.', 420, 772, 'Desktop', 400),
     s('store', 'App Store', 'The App Store showing popular apps and categories to browse.', 1600, 376, 'Apps and settings'),
     s('settings-appearance', 'Appearance settings', 'Settings, Appearance page: dark, light and auto modes, accent colours and text size.', 1600, 907, 'Apps and settings'),
     s('settings-wallpaper', 'Wallpaper settings', 'Settings, Wallpaper page with a preview and a choice of wallpapers.', 1600, 907, 'Apps and settings'),
