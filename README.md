@@ -2,7 +2,7 @@
 
 # Sankasi OS website
 
-The public website for [Sankasi OS](https://sankasi.pages.dev), a calm, simple desktop operating system. Built with [Docusaurus](https://docusaurus.io/).
+The public website for [Sankasi OS](https://sankasi.com), a calm, simple desktop operating system. Built with [Docusaurus](https://docusaurus.io/).
 
 ## Develop
 
@@ -24,4 +24,4 @@ Fixes are welcome. Please sign off your commits (`git commit -s`) under the [Dev
 
 ## Licence
 
-The website code and content are licensed under the [Apache License 2.0](LICENSE). "Sankasi", "Sankasi OS" and the Sankasi logo are trademarks and are not covered by that licence. See the [trademark policy](https://sankasi.pages.dev/docs/trademark).
+The website code and content are licensed under the [Apache License 2.0](LICENSE). "Sankasi", "Sankasi OS" and the Sankasi logo are trademarks and are not covered by that licence. See the [trademark policy](https://sankasi.com/docs/trademark).

@@ -11,7 +11,7 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://sankasi.pages.dev',
+  url: 'https://sankasi.com',
   baseUrl: '/',
 
   organizationName: 'Sankasi',
