@@ -100,6 +100,7 @@ const config: Config = {
         {
           title: 'Community',
           items: [
+            {label: 'Discord', href: 'https://discord.gg/kv3cA8s4N'},
             {label: 'X', href: 'https://x.com/sankasihq'},
             {label: 'Bluesky', href: 'https://bsky.app/profile/sankasi.com'},
             {label: 'Mastodon', href: 'https://mastodon.social/@sankasi'},
