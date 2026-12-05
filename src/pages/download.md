@@ -1,20 +1,72 @@
 ---
-title: Build status
-description: Sankasi OS public builds are coming. There is no download yet.
+title: Download
+description: Download Sankasi OS 0.1.0 Alpha 1, the first public build. An early alpha to try in a virtual machine or on a spare machine.
 ---
 
-# Build status
+# Download
 
 <div className="sk-note">
 
-**Public builds are coming.** There is no download yet.
+**Early alpha: not for daily use.** Things will break, and an update may need a reinstall. Try it in a virtual machine or on a spare machine, never on a computer whose data you need.
 
 </div>
 
-Sankasi OS is in early development. It installs and runs on real laptops, but it is not ready for daily use. The source code and the first public builds are being prepared. Testing so far has been on generic Intel laptops.
+## Sankasi OS 0.1.0 Alpha 1
 
-When the first builds are published, this page will link to them, together with instructions for checking the download and installing it. Until then:
+The first public build, released on 5 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.1) for what works and the known issues.
 
-- See [what Sankasi OS looks like today](/screenshots).
-- Read the [introduction](/docs/intro) and the [install notes](/docs/install).
-- Follow the project on [GitHub](https://github.com/Sankasi).
+| File | Size | What it is |
+| --- | --- | --- |
+| [`sankasi-os-0.1.0-alpha.1-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso) | 924 MiB (968,437,760 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
+| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/SHA256SUMS) | | Checksums of the release files |
+| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/SHA256SUMS.asc) | | Signature of the checksums |
+
+SHA256 of the ISO:
+
+```text
+52be7454fb87049a61857f127c26d402b9b44cbf6e3ba4a08fa69517b5aff39f
+```
+
+<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso">Download the ISO (924 MiB)</a>
+
+## Check the download
+
+The checksums are signed with the Sankasi OS Archive Signing Key:
+
+```text
+Sankasi OS Archive Signing Key <archive@sankasi.com>
+239F 60F8 91F1 D094 3F8D  4119 3FF8 7004 080E 7061
+```
+
+On Linux, with the ISO, `SHA256SUMS` and `SHA256SUMS.asc` in one folder:
+
+```bash
+curl -fsSLO https://sankasi.com/keys/sankasi-archive-keyring.asc
+gpg --import sankasi-archive-keyring.asc
+gpg --verify SHA256SUMS.asc SHA256SUMS
+sha256sum -c SHA256SUMS --ignore-missing
+```
+
+`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.1-amd64.iso: OK`. If either check fails, do not use the file.
+
+To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.1-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.1-amd64.iso SHA256`. Compare the result with the SHA256 above.
+
+## Try it
+
+- **In a virtual machine:** create a 64-bit Linux VM with UEFI firmware, 4 GB of memory and a 32 GB disk, attach the ISO and start it.
+- **On a spare machine:** write the ISO to a USB stick of 2 GB or more with a tool such as balenaEtcher, or `dd` on Linux, then boot from the stick.
+
+The installer starts on its own. The [install guide](/docs/install) has the steps.
+
+## Tested hardware
+
+| Hardware | Status |
+| --- | --- |
+| Dell Latitude 7300 (Intel UHD 620) | Installs and runs |
+| Desktop PC with an NVIDIA RTX 2060 | Installs and runs; the compositor may fall back to CPU drawing |
+
+## Help and feedback
+
+- Ask questions and tell us how it runs on your machine on [Discord](https://discord.gg/kv3cA8s4N).
+- Report bugs on [GitHub](https://github.com/Sankasi/sankasi-os/issues). Include your hardware and the output of `sankasi-logs`.
+- Build it yourself from the [source code](https://github.com/Sankasi/sankasi-os).

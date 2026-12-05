@@ -68,7 +68,7 @@ const config: Config = {
           position: 'left',
           label: 'Docs',
         },
-        {to: '/download', label: 'Build status', position: 'right'},
+        {to: '/download', label: 'Download', position: 'right'},
         {
           href: 'https://github.com/Sankasi',
           label: 'GitHub',
@@ -91,7 +91,7 @@ const config: Config = {
         {
           title: 'Project',
           items: [
-            {label: 'Build status', to: '/download'},
+            {label: 'Download', to: '/download'},
             {label: 'Contributing', to: '/docs/contributing'},
             {label: 'Trademark policy', to: '/docs/trademark'},
             {label: 'GitHub', href: 'https://github.com/Sankasi'},

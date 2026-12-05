@@ -139,14 +139,14 @@ function BuildStatus(): ReactNode {
       <div className="sk-container">
         <div className={styles.cta}>
           <Heading as="h2" className="sk-h2">
-            Public builds are coming.
+            The first alpha is out.
           </Heading>
           <p className="sk-body">
-            There is no download yet. Sankasi OS is in early development, and the first public builds are being prepared.
-            Testing so far has been on generic Intel laptops.
+            Sankasi OS 0.1.0 Alpha 1 is an early alpha, not for daily use: try it in a virtual machine or on a spare
+            machine.
           </p>
-          <Link className="button button--primary button--lg" to="/docs/install">
-            Read installation information
+          <Link className="button button--primary button--lg" to="/download">
+            Download the alpha
           </Link>
         </div>
       </div>
