@@ -27,7 +27,13 @@ SHA256 of the ISO:
 52be7454fb87049a61857f127c26d402b9b44cbf6e3ba4a08fa69517b5aff39f
 ```
 
+<div style={{display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap"}}>
+
 <a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso">Download the ISO (924 MiB)</a>
+
+<a href="https://github.com/Sankasi/sankasi-os/releases"><img src="https://img.shields.io/github/downloads/Sankasi/sankasi-os/total?label=downloads" alt="downloads" height="20" /></a>
+
+</div>
 
 ## Check the download
 
