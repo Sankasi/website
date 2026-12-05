@@ -101,9 +101,10 @@ const config: Config = {
           title: 'Community',
           items: [
             {label: 'X', href: 'https://x.com/sankasihq'},
-            {label: 'Bluesky', href: 'https://bsky.app/profile/sankasi.bsky.social'},
+            {label: 'Bluesky', href: 'https://bsky.app/profile/sankasi.com'},
             {label: 'Mastodon', href: 'https://mastodon.social/@sankasi'},
             {label: 'YouTube', href: 'https://www.youtube.com/@sankasihq'},
+            {label: 'Reddit', href: 'https://www.reddit.com/user/sankasihq/'},
             {label: 'Email', href: 'mailto:hello@sankasi.com'},
           ],
         },
