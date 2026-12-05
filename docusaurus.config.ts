@@ -45,6 +45,7 @@ const config: Config = {
     ],
   ],
 
+  headTags: [{tagName: 'link', attributes: {rel: 'me', href: 'https://mastodon.social/@sankasi'}}],
   themeConfig: {
     image: 'img/sankasi-social.png',
     colorMode: {
@@ -94,6 +95,16 @@ const config: Config = {
             {label: 'Contributing', to: '/docs/contributing'},
             {label: 'Trademark policy', to: '/docs/trademark'},
             {label: 'GitHub', href: 'https://github.com/Sankasi'},
+          ],
+        },
+        {
+          title: 'Community',
+          items: [
+            {label: 'X', href: 'https://x.com/sankasihq'},
+            {label: 'Bluesky', href: 'https://bsky.app/profile/sankasi.bsky.social'},
+            {label: 'Mastodon', href: 'https://mastodon.social/@sankasi'},
+            {label: 'YouTube', href: 'https://www.youtube.com/@sankasihq'},
+            {label: 'Email', href: 'mailto:hello@sankasi.com'},
           ],
         },
       ],
