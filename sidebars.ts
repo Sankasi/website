@@ -4,6 +4,7 @@ const sidebars: SidebarsConfig = {
   docsSidebar: [
     'intro',
     'install',
+    'getting-started',
     {
       type: 'category',
       label: 'Apps',
