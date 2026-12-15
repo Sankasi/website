@@ -62,6 +62,7 @@ const config: Config = {
       items: [
         {to: '/features', label: 'Features', position: 'left'},
         {to: '/screenshots', label: 'Screenshots', position: 'left'},
+        {to: '/releases', label: 'Releases', position: 'left'},
         {to: '/platform', label: 'Platform', position: 'left'},
         {
           type: 'docSidebar',

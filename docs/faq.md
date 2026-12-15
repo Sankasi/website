@@ -15,7 +15,7 @@ Not yet. Sankasi OS installs and runs on real laptops, but it is in early develo
 
 ## Where can I download it?
 
-The first public build, Sankasi OS 0.1.0 Alpha 1, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
+The newest pre-release, Sankasi OS 0.1.0 Alpha 10, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
 
 ## When will the source code be published?
 

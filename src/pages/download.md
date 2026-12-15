@@ -1,6 +1,6 @@
 ---
 title: Download
-description: Download Sankasi OS 0.1.0 Alpha 1, the first public build. An early alpha to try in a virtual machine or on a spare machine.
+description: Download Sankasi OS 0.1.0 Alpha 10, pre-release v0.1.0-alpha.10. An early alpha to try in a virtual machine or on a spare machine.
 ---
 
 # Download
@@ -11,25 +11,28 @@ description: Download Sankasi OS 0.1.0 Alpha 1, the first public build. An early
 
 </div>
 
-## Sankasi OS 0.1.0 Alpha 1
+## Sankasi OS 0.1.0 Alpha 10
 
-The first public build, released on 5 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.1) for what works and the known issues.
+Released on 15 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.10) for what works and the known issues, or see every [release](/releases) so far.
 
 | File | Size | What it is |
 | --- | --- | --- |
-| [`sankasi-os-0.1.0-alpha.1-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso) | 924 MiB (968,437,760 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
-| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/SHA256SUMS) | | Checksums of the release files |
-| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/SHA256SUMS.asc) | | Signature of the checksums |
+| [`sankasi-os-0.1.0-alpha.10-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.10/sankasi-os-0.1.0-alpha.10-amd64.iso) | 1441 MiB (1,511,313,408 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
+| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.10/SHA256SUMS) | | Checksums of the release files |
+| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.10/SHA256SUMS.asc) | | Signature of the checksums |
+| [`sankasi-os-0.1.0-alpha.10-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.10/sankasi-os-0.1.0-alpha.10-debs-amd64.tar) | 428 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
 
 SHA256 of the ISO:
 
 ```text
-52be7454fb87049a61857f127c26d402b9b44cbf6e3ba4a08fa69517b5aff39f
+e9cb3faa049e524eb783e89e797341e5b0dd4208eb5f57ec1cff4dbe56310d51
 ```
 
 <div style={{display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap"}}>
 
-<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso">Download the ISO (924 MiB)</a>
+<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.10/sankasi-os-0.1.0-alpha.10-amd64.iso">Download the ISO (1441 MiB)</a>
+
+<a href="https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.10"><img src="https://img.shields.io/github/v/release/Sankasi/sankasi-os?label=release" alt="release" height="20" /></a>
 
 <a href="https://github.com/Sankasi/sankasi-os/releases"><img src="https://img.shields.io/github/downloads/Sankasi/sankasi-os/total?label=downloads" alt="downloads" height="20" /></a>
 
@@ -53,9 +56,9 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 sha256sum -c SHA256SUMS --ignore-missing
 ```
 
-`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.1-amd64.iso: OK`. If either check fails, do not use the file.
+`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.10-amd64.iso: OK`. If either check fails, do not use the file.
 
-To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.1-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.1-amd64.iso SHA256`. Compare the result with the SHA256 above.
+To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.10-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.10-amd64.iso SHA256`. Compare the result with the SHA256 above.
 
 ## Try it
 

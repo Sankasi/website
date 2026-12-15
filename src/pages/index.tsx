@@ -139,10 +139,10 @@ function BuildStatus(): ReactNode {
       <div className="sk-container">
         <div className={styles.cta}>
           <Heading as="h2" className="sk-h2">
-            The first alpha is out.
+            The latest alpha is out.
           </Heading>
           <p className="sk-body">
-            Sankasi OS 0.1.0 Alpha 1 is an early alpha, not for daily use: try it in a virtual machine or on a spare
+            Sankasi OS 0.1.0 Alpha 10 is an early alpha, not for daily use: try it in a virtual machine or on a spare
             machine.
           </p>
           <Link className="button button--primary button--lg" to="/download">
