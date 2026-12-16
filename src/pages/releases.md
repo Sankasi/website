@@ -8,6 +8,17 @@ description: Every Sankasi OS release so far, newest first.
 
 Every Sankasi OS release so far, newest first. Every release is a pre-release: an early alpha, not for daily use.
 
+## Sankasi OS 0.1.0 Alpha 11
+
+16 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.11) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.11/sankasi-os-0.1.0-alpha.11-amd64.iso)
+
+- Top-bar apps can be pinned, reordered and removed like a macOS Dock (right-click, long-press or drag)
+- Real app menus from Chrome, Electron apps and others appear in the top bar
+- Hover zoom on top-bar app icons, plus a scrolling launcher with every app
+- Touch works in X11 apps such as Electron chat apps, and the volume/brightness display no longer blinks
+- New macOS-style Settings pages for Bluetooth, Battery and Displays
+
+
 ## Sankasi OS 0.1.0 Alpha 10
 
 15 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.10) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.10/sankasi-os-0.1.0-alpha.10-amd64.iso)
