@@ -8,6 +8,17 @@ description: Every Sankasi OS release so far, newest first.
 
 Every Sankasi OS release so far, newest first. Every release is a pre-release: an early alpha, not for daily use.
 
+## Sankasi OS 0.1.0 Alpha 12
+
+17 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.12) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/sankasi-os-0.1.0-alpha.12-amd64.iso)
+
+- New macOS-style lock and login screen with your wallpaper, a large clock and a clean password field
+- Menus, popovers, Control Centre and window bodies are now solid Light/Dark - no more see-through glass
+- Terminal redesigned like macOS: solid body, one title bar, no tab strip for a single window
+- Settings gains macOS panes: Lock Screen, Wallpaper, Notifications, Focus, Privacy, Screen Time, Mouse, Keyboard, Storage, Wi-Fi and the General sub-pages
+- Top-bar fixes: crisp Files, Calendar and Claude icons, badges inside the bar, reliable window resize and Wi-Fi DNS that survives unplugging Ethernet
+
+
 ## Sankasi OS 0.1.0 Alpha 11
 
 16 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.11) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.11/sankasi-os-0.1.0-alpha.11-amd64.iso)
