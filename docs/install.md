@@ -13,11 +13,11 @@ Sankasi OS 0.1.0 Alpha 1 is an early alpha, not for daily use. Try it in a virtu
 
 ## Get the ISO
 
-Download `sankasi-os-0.1.0-alpha.12-amd64.iso` from the [Download](/download) page and check it there with `SHA256SUMS` and its signature.
+Download `sankasi-os-0.1.0-alpha.13-amd64.iso` from the [Download](/download) page and check it there with `SHA256SUMS` and its signature.
 
 ## Start the installer
 
-1. **Virtual machine:** create a 64-bit Linux VM with UEFI firmware, at least 4 GB of memory and a 32 GB disk, and attach the ISO as its CD/DVD drive. **Spare machine:** write the ISO to a USB stick of 2 GB or more (balenaEtcher, or `sudo dd if=sankasi-os-0.1.0-alpha.12-amd64.iso of=/dev/sdX bs=4M status=progress` on Linux, where `/dev/sdX` is the stick), then boot from it.
+1. **Virtual machine:** create a 64-bit Linux VM with UEFI firmware, at least 4 GB of memory and a 32 GB disk, and attach the ISO as its CD/DVD drive. **Spare machine:** write the ISO to a USB stick of 2 GB or more (balenaEtcher, or `sudo dd if=sankasi-os-0.1.0-alpha.13-amd64.iso of=/dev/sdX bs=4M status=progress` on Linux, where `/dev/sdX` is the stick), then boot from it.
 2. The installer starts on its own. Choose the language, the disk, the time zone and Wi-Fi, and create your account.
 3. Restart when it is done and remove the ISO or the stick.
 

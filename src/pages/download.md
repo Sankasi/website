@@ -1,6 +1,6 @@
 ---
 title: Download
-description: Download Sankasi OS 0.1.0 Alpha 12, pre-release v0.1.0-alpha.12. An early alpha to try in a virtual machine or on a spare machine.
+description: Download Sankasi OS 0.1.0 Alpha 13, pre-release v0.1.0-alpha.13. An early alpha to try in a virtual machine or on a spare machine.
 ---
 
 # Download
@@ -11,28 +11,28 @@ description: Download Sankasi OS 0.1.0 Alpha 12, pre-release v0.1.0-alpha.12. An
 
 </div>
 
-## Sankasi OS 0.1.0 Alpha 12
+## Sankasi OS 0.1.0 Alpha 13
 
-Released on 17 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.12) for what works and the known issues, or see every [release](/releases) so far.
+Released on 18 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.13) for what works and the known issues, or see every [release](/releases) so far.
 
 | File | Size | What it is |
 | --- | --- | --- |
-| [`sankasi-os-0.1.0-alpha.12-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/sankasi-os-0.1.0-alpha.12-amd64.iso) | 1442 MiB (1,511,809,024 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
-| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/SHA256SUMS) | | Checksums of the release files |
-| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/SHA256SUMS.asc) | | Signature of the checksums |
-| [`sankasi-os-0.1.0-alpha.12-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/sankasi-os-0.1.0-alpha.12-debs-amd64.tar) | 429 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
+| [`sankasi-os-0.1.0-alpha.13-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-amd64.iso) | 1626 MiB (1,705,463,808 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
+| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/SHA256SUMS) | | Checksums of the release files |
+| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/SHA256SUMS.asc) | | Signature of the checksums |
+| [`sankasi-os-0.1.0-alpha.13-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-debs-amd64.tar) | 434 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
 
 SHA256 of the ISO:
 
 ```text
-76879630cb108c30f6dd3ff0c07530af5b3f7a981d19c2e8141a70f768bebe24
+76dfd10a8445421bd256e59b593f9aa62b76f359e949b7ac5801006c386efc56
 ```
 
 <div style={{display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap"}}>
 
-<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/sankasi-os-0.1.0-alpha.12-amd64.iso">Download the ISO (1442 MiB)</a>
+<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-amd64.iso">Download the ISO (1626 MiB)</a>
 
-<a href="https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.12"><img src="https://img.shields.io/github/v/release/Sankasi/sankasi-os?label=release" alt="release" height="20" /></a>
+<a href="https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.13"><img src="https://img.shields.io/github/v/release/Sankasi/sankasi-os?label=release" alt="release" height="20" /></a>
 
 <a href="https://github.com/Sankasi/sankasi-os/releases"><img src="https://img.shields.io/github/downloads/Sankasi/sankasi-os/total?label=downloads" alt="downloads" height="20" /></a>
 
@@ -56,9 +56,9 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 sha256sum -c SHA256SUMS --ignore-missing
 ```
 
-`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.12-amd64.iso: OK`. If either check fails, do not use the file.
+`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.13-amd64.iso: OK`. If either check fails, do not use the file.
 
-To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.12-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.12-amd64.iso SHA256`. Compare the result with the SHA256 above.
+To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.13-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.13-amd64.iso SHA256`. Compare the result with the SHA256 above.
 
 ## Try it
 

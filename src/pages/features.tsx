@@ -121,7 +121,7 @@ export default function Features(): ReactNode {
                 The latest alpha is out.
               </Heading>
               <p className="sk-body">
-                Sankasi OS 0.1.0 Alpha 12 is an early alpha, not for daily use: try it in a virtual machine or on a spare
+                Sankasi OS 0.1.0 Alpha 13 is an early alpha, not for daily use: try it in a virtual machine or on a spare
                 machine.
               </p>
               <Link className="button button--primary button--lg" to="/download">

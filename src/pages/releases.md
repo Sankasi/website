@@ -8,6 +8,17 @@ description: Every Sankasi OS release so far, newest first.
 
 Every Sankasi OS release so far, newest first. Every release is a pre-release: an early alpha, not for daily use.
 
+## Sankasi OS 0.1.0 Alpha 13
+
+18 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.13) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-amd64.iso)
+
+- Installs on real laptops
+- A graphical installer with disk, time zone and Wi-Fi setup
+- A login screen with Wi-Fi
+- Its own Rust Wayland compositor, with frosted-glass windows, animations and hover effects
+- A top bar with launcher, notifications, calendar and quick settings
+
+
 ## Sankasi OS 0.1.0 Alpha 12
 
 17 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.12) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.12/sankasi-os-0.1.0-alpha.12-amd64.iso)
