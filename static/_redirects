@@ -1,0 +1,2 @@
+# Updates of installed Sankasi OS systems (apt). One place to change if the files ever move; installed systems keep using https://sankasi.com/apt/
+/apt/* https://github.com/Sankasi/sankasi-os/releases/download/apt/:splat 302
