@@ -5,7 +5,7 @@ title: Trademark policy
 
 # Trademark policy
 
-"Sankasi", "Sankasi OS" and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd., the [company](/company) behind Sankasi OS. The Apache License 2.0 covers the code. It does not grant rights to use these trademarks.
+"Sankasi", "Sankasi OS" and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd., the [company](/company) behind Sankasi OS. No licence for any Sankasi OS software grants rights to use these trademarks.
 
 ## You may
 

@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Sankasi OS',
-  tagline: 'A calm, simple desktop operating system. Open source.',
+  tagline: 'A calm, simple desktop operating system.',
   favicon: 'img/favicon.png',
 
   future: {
@@ -95,7 +95,7 @@ const config: Config = {
           items: [
             {label: 'Company', to: '/company'},
             {label: 'Download', to: '/download'},
-            {label: 'Contributing', to: '/docs/contributing'},
+            {label: 'How to help', to: '/docs/contributing'},
             {label: 'Trademark policy', to: '/docs/trademark'},
             {label: 'GitHub', href: 'https://github.com/Sankasi'},
           ],
@@ -113,7 +113,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} Qiaben Healthcare Solutions Pvt. Ltd.<br />1/39, Veerappanur, Coimbatore, Tamil Nadu 641105, India<br />Code licensed under Apache-2.0. Sankasi and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd.`,
+      copyright: `© ${new Date().getFullYear()} Qiaben Healthcare Solutions Pvt. Ltd.<br />1/39, Veerappanur, Coimbatore, Tamil Nadu 641105, India<br />Sankasi and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd.`,
     },
     prism: {
       theme: prismThemes.github,

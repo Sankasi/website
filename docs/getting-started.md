@@ -121,7 +121,7 @@ We recommend checking for updates regularly during the alpha period, as fixes an
 
 - [Apps](/docs/apps/files): explore Files, Settings, Terminal and other core apps.
 - [Troubleshooting](/docs/troubleshooting): solutions for common issues.
-- [Contributing](/docs/contributing): how to help improve Sankasi OS.
+- [How to help](/docs/contributing): test it and tell us what you find.
 - [FAQ](/docs/faq): short answers to common questions.
 
 Questions and reports are welcome on [Discord](https://discord.gg/kv3cA8s4N) and [GitHub](https://github.com/Sankasi/sankasi-os/issues).

@@ -78,4 +78,3 @@ The installer starts on its own. The [install guide](/docs/install) has the step
 
 - Ask questions and tell us how it runs on your machine on [Discord](https://discord.gg/kv3cA8s4N).
 - Report bugs on [GitHub](https://github.com/Sankasi/sankasi-os/issues). Include your hardware and the output of `sankasi-logs`.
-- Build it yourself from the [source code](https://github.com/Sankasi/sankasi-os).

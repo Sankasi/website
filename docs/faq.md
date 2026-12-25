@@ -21,13 +21,13 @@ Not yet. Sankasi OS installs and runs on real laptops, but it is in early develo
 
 The newest pre-release, Sankasi OS 0.1.0 Alpha 13, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
 
-## When will the source code be published?
+## Is it free?
 
-It is published: [github.com/Sankasi/sankasi-os](https://github.com/Sankasi/sankasi-os), under the Apache License 2.0.
+The alpha releases are free to download and try.
 
-## Is it free and open source?
+## Is the source code public?
 
-Yes. The code is licensed under the Apache License 2.0. The "Sankasi" name and logo are trademarks and are not covered by that licence; see the [trademark policy](./trademark.md).
+No. Sankasi OS is developed privately. The installer images, packages and release notes are public on [GitHub](https://github.com/Sankasi/sankasi-os/releases). Releases up to 0.1.0 Alpha 13 were published under the Apache License 2.0. The Debian packages in Sankasi OS keep their own licences, and our changes to other projects are published where their licences ask for it.
 
 ## What hardware does it run on?
 
@@ -35,4 +35,4 @@ So far it has been tested on generic Intel laptops. See [Install](./install.md#h
 
 ## How can I help?
 
-See [Contributing](./contributing.md).
+See [How to help](./contributing.md).

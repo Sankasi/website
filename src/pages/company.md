@@ -20,4 +20,4 @@ Email: [hello@sankasi.com](mailto:hello@sankasi.com)
 
 ## Name and logo
 
-"Sankasi", "Sankasi OS" and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd. The code is licensed under the Apache License 2.0. See the [trademark policy](/docs/trademark).
+"Sankasi", "Sankasi OS" and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd. See the [trademark policy](/docs/trademark).

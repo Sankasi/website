@@ -110,22 +110,21 @@ function Apps(): ReactNode {
   );
 }
 
-function OpenSource(): ReactNode {
+function Trademarks(): ReactNode {
   return (
     <section className={`sk-section ${styles.open}`}>
       <div className="sk-container">
         <div className={styles.openInner}>
           <hr className="sk-rule" />
           <Heading as="h2" className="sk-h2">
-            Built in the open.
+            Built with care.
           </Heading>
           <p className="sk-body">
-            Sankasi’s compositor, shell and core apps are written mostly in Rust. The code is licensed under Apache-2.0.
-            The source code is being prepared for public release.
+            Sankasi’s compositor, shell and core apps are written mostly in Rust. Every alpha is free to try.
           </p>
           <p className={styles.fine}>
             The Sankasi name and logo are trademarks. See the <Link to="/docs/trademark">trademark policy</Link> and{' '}
-            <Link to="/docs/contributing">how to contribute</Link>.
+            <Link to="/docs/contributing">how to help</Link>.
           </p>
         </div>
       </div>
@@ -163,7 +162,7 @@ export default function Home(): ReactNode {
       <main>
         <Features />
         <Apps />
-        <OpenSource />
+        <Trademarks />
         <BuildStatus />
       </main>
     </Layout>
