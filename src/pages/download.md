@@ -20,7 +20,7 @@ Released on 24 December 2026. Read the [release notes](https://github.com/Sankas
 | [`sankasi-os-0.1.0-alpha.14-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso) | 1823 MiB (1,911,789,568 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
 | [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS) | | Checksums of the release files |
 | [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS.asc) | | Signature of the checksums |
-| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | TAR1823 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
+| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | 222 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
 
 SHA256 of the ISO:
 

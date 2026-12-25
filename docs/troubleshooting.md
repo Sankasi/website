@@ -40,7 +40,7 @@ We plan to fix these in the coming alphas.
 - **Keyring:** with automatic login the keyring asks for its password the first time an app needs it.
 - **Wi-Fi:** slow on the MediaTek MT7925 (Wi-Fi 7) card.
 - **Not tested:** legacy BIOS boot on real hardware. The update from alpha.13 was rehearsed in a virtual machine, not on a real PC.
-@@REAL_PC_INSTALL@@
+- The installer was started on one real laptop (Dell, Intel UHD 620 graphics) before this release. Complete installs were tested in virtual machines only.
 
 ## Wi-Fi
 
