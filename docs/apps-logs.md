@@ -6,30 +6,32 @@ slug: /apps/logs
 
 # Logs
 
-Logs displays system and application log messages from journald in a searchable, filterable interface. It helps you diagnose problems, monitor services and review boot history.
+Logs displays system and application log messages from journald in a searchable, filterable interface. It helps you diagnose problems and monitor your apps and services.
 
 ## Key tasks
 
-- **Browse logs:** scroll through log entries in chronological order. Each entry shows timestamp, priority icon, sender name and message.
-- **Filter by priority:** click the priority buttons (Emergency, Alert, Critical, Error, Warning, Notice, Info, Debug) to show only messages at or above that level.
-- **Search:** type in the search bar to filter log messages by text. Searches match against the full message, sender and unit name.
-- **Filter by time:** use the time-range selector to view logs from today, yesterday or a custom range.
-- **Filter by unit:** type a systemd unit name (e.g. `sankasi-compositor`, `NetworkManager`) in the Unit field to see only that service's logs.
-- **Export:** click Export to save the currently visible log entries as plain text or JSON.
-- **Follow live:** toggle Follow mode to auto-scroll as new messages arrive, like `journalctl -f`.
+- **Browse logs:** scroll through the log entries, newest first. Each entry shows the time, level, source and message. Click a column heading to sort by it, and click an entry to see its full message.
+- **Filter by level:** open the Level menu and choose a threshold, such as "Error & above" or "Warning & above", to show only messages at that level or more severe. "All levels" shows everything.
+- **Search:** type in the search field to filter log entries by their message text.
+- **Filter by time:** open the time-range menu and choose Last 5 min, Last 15 min, Last hour, Last 24 h or Last 7 days, or choose Custom to enter a start and end date.
+- **Filter by app:** open the app menu and choose an app to see only its logs. "All Apps" shows everything.
+- **Export:** click Export, enter a file name, choose .txt or .json, and click Save to save the entries you are viewing.
+- **Follow live:** turn on Follow to keep the newest entries in view as new messages arrive. The button reads "Following" while it is on.
+- **Copy:** select an entry and click Copy message, or press Ctrl+C, to copy its message.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Ctrl+F | Focus search bar |
-| Escape | Clear search / filters |
-| F | Toggle follow mode |
+| / or Ctrl+F | Focus the search field |
 | Ctrl+E | Export logs |
-| Home / End | Jump to oldest / newest entry |
-| Page Up / Page Down | Scroll by page |
-| 1–8 | Set minimum priority level |
+| Ctrl+R | Try again after a journal error |
+| Up / Down arrow | Select the previous / next entry |
+| Page Up / Page Down | Move up / down by a page |
+| Ctrl+C | Copy the selected message |
+| Tab / Shift+Tab | Move between controls |
+| Escape | Close the entry details |
 
 ## Permissions
 
-Some log entries require elevated privileges to read. If entries appear greyed out or missing, click "Authenticate" in the toolbar to grant access via polkit. Authentication lasts for the current session.
+Some log entries need extra permission to read. When Logs shows "System logs require permission", click "Unlock System Logs" and approve the authentication prompt, or click "Show User Journal Only" to see just your own entries.

@@ -19,7 +19,7 @@ It is a metadata-driven application platform — object engine, rules and formul
 
 ```text
 Web UI (React + TypeScript, metadata-driven record pages)
-API server (axum): REST + GraphQL + bulk + OData + CDC
+API server (axum): REST routes, plus GraphQL, bulk, OData and CDC modules
 Apps:    CRM · Sales · Commerce · Finance · HR · Portal
 Engines: object/metadata · formula · flow · reports · AI
 Core:    tenancy + Postgres RLS · auth · hash-chained audit

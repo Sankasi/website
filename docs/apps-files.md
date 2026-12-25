@@ -14,15 +14,15 @@ Files is the file manager for Sankasi OS. It lets you browse, open, copy, move a
 - **Open files:** double-click a file to open it in its default app. Right-click for "Open With" to choose a different app.
 - **Copy and move:** select one or more items, press Ctrl+C to copy or Ctrl+X to cut, navigate to the destination, then press Ctrl+V to paste.
 - **Rename:** select an item and press F2, or right-click and choose Rename.
-- **Delete:** select items and press Delete to move them to Trash, or Shift+Delete to delete permanently.
-- **Search:** type in the search bar at the top to filter the current folder by name.
+- **Delete:** select items and press Delete to move them to Trash, or Shift+Delete to delete permanently (Files asks you to confirm first).
+- **Search:** click the search field at the top (or press Ctrl+F) and type. Pick "This folder" or "This Computer" to set where it looks.
 - **Properties:** right-click any item and choose Properties to see its size, type, permissions and timestamps.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Enter | Open selected item |
+| Enter | Open the selected folder; on a file, start renaming it |
 | Backspace | Go up one level |
 | Ctrl+N | New window |
 | Ctrl+Shift+N | New folder |
@@ -40,4 +40,4 @@ Files is the file manager for Sankasi OS. It lets you browse, open, copy, move a
 
 ## Sidebar locations
 
-The left sidebar shows quick-access locations: Home, Desktop, Documents, Downloads, Music, Pictures, Videos, Trash and any mounted drives. Click a location to jump to it. Drag items onto a sidebar location to move or copy them there.
+The left sidebar shows quick-access locations: Home, Desktop, Documents, Downloads, Music, Pictures, Videos, Trash and any mounted drives. Click a location to jump to it. Drag a folder onto the sidebar to add it as a bookmark.

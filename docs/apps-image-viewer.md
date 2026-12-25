@@ -6,32 +6,39 @@ slug: /apps/image-viewer
 
 # Image Viewer
 
-Image Viewer opens photos and graphics quickly with zoom, rotate and basic editing tools. It supports common formats including PNG, JPEG, WebP, SVG, BMP and GIF (animated).
+Image Viewer opens photos and graphics quickly with zoom, rotate and a details panel. It opens PNG and JPEG pictures.
 
 ## Key tasks
 
-- **Open images:** double-click an image file in Files, or drag it onto Image Viewer. Use File → Open to browse.
-- **Zoom:** scroll wheel or Ctrl++/Ctrl+- to zoom in and out. Ctrl+0 resets to fit-window. Double-click toggles between fit and 100%.
-- **Navigate:** press Left/Right arrow keys or click the side arrows to move through images in the same folder.
-- **Rotate:** press R to rotate 90° clockwise, Shift+R for counter-clockwise. Rotations are saved on close if you confirm.
-- **Fullscreen:** press F11 or double-click the image to enter fullscreen mode. Press Escape or F11 to exit.
-- **Properties:** press Ctrl+I or use the menu to see dimensions, file size, format, EXIF data and colour profile.
-- **Set as wallpaper:** right-click any image and choose "Set as Wallpaper" to apply it as your desktop background.
+- **Open images:** double-click a picture in Files, or drag it onto Image Viewer. Press Ctrl+O to browse for a file.
+- **Zoom:** scroll the mouse wheel, or press + and - to zoom in and out. Ctrl+= and Ctrl+- zoom in bigger steps. Press 0 or Home to fit the window, and 1 for actual size. Double-click the picture to switch between fit and 2x.
+- **Move around:** when zoomed in, press the arrow keys to pan the picture.
+- **Navigate:** click the arrows that appear at the left and right edges to move through the pictures in the same folder, or swipe sideways on a trackpad.
+- **Rotate:** press R to rotate 90 degrees clockwise. Press Ctrl+S to save the rotation to the file.
+- **Properties:** press I or click the info button to see the name, size, dimensions, date, camera and location of the picture.
+- **Delete:** press Delete and confirm to move the picture to Trash. Choose Undo to bring it back.
+- **Copy:** press Ctrl+C to copy the picture to the clipboard.
+- **Print:** press Ctrl+P to print the picture.
+- **Help:** press F1 to see the keyboard shortcuts.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Left / Right | Previous / next image |
-| Ctrl++ / Ctrl+- | Zoom in / out |
-| Ctrl+0 | Fit to window |
-| R / Shift+R | Rotate clockwise / counter-clockwise |
-| F11 | Toggle fullscreen |
-| Ctrl+I | Image properties |
+| Ctrl+O | Open a file |
+| + / - | Zoom in / out |
+| Ctrl+= / Ctrl+- | Zoom in / out in bigger steps |
+| 0 or Home | Fit to window |
+| 1 | Actual size |
+| Arrow keys | Pan the picture |
+| R | Rotate clockwise |
+| Ctrl+S | Save rotation |
+| I | Show or hide the info panel |
 | Delete | Move to Trash |
 | Ctrl+C | Copy image to clipboard |
-| Ctrl+S | Save changes |
+| Ctrl+P | Print |
+| F1 | Keyboard shortcuts |
 
 ## Supported formats
 
-PNG, JPEG, WebP, SVG, BMP, GIF (including animated), ICO, TIFF, AVIF and HEIC (when system codecs are installed).
+PNG and JPEG.

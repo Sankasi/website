@@ -6,30 +6,34 @@ slug: /apps/photos
 
 # Photos
 
-Photos organises your pictures and videos into a visual timeline with albums, favourites and search. It imports from your Pictures folder and any connected devices.
+Photos organises your pictures into a visual library with albums, favourites and a slideshow. It shows pictures from your Pictures folder, and pictures you import.
 
 ## Key tasks
 
-- **Browse:** scroll through your photo library in timeline view, grouped by date. Click a thumbnail to open it full-size in Image Viewer.
-- **Albums:** create albums to group photos manually. Drag thumbnails into an album in the sidebar, or select photos and choose "Add to Album" from the menu.
-- **Favourites:** click the heart icon on any photo to mark it as a favourite. The Favourites album collects them automatically.
-- **Search:** type in the search bar to find photos by date or file name.
-- **Import:** connect a camera or phone via USB and click Import in the sidebar to copy new photos into your library.
-- **Delete:** select photos and press Delete to move them to Trash. They remain in Trash until you empty it.
-- **Share:** right-click a photo and choose Share to send it via email, messaging or copy to clipboard.
+- **Browse:** scroll through your pictures in the Library, grouped by date. Double-click a thumbnail to open it in Image Viewer.
+- **Albums:** choose Albums in the sidebar and click + to create one. To put pictures in an album, right-click them and choose Move to Album. Rename an album with F2 or its right-click menu.
+- **Favourites:** select a picture and press F, or right-click it and choose Favourite. The Favourites section collects them.
+- **Edit:** select a picture and press E, or right-click and choose Edit.
+- **Slideshow:** click the Slideshow button in the toolbar.
+- **Import:** click Import Photos and choose pictures from any folder or drive. They are copied into `~/Pictures/Photos`, in a folder for the month. The Imports section lists them.
+- **Delete:** select pictures and press Delete to move them to Recently Deleted. They stay there for 30 days. Restore them from the right-click menu, or choose Delete Permanently (Shift+Delete) to remove them for good.
+- **Share:** select pictures and click Share in the toolbar, then choose an app or Files.
+- **Select several:** Ctrl+click, or press and hold a thumbnail.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Enter | Open selected photo |
-| Delete | Move to Trash |
 | Ctrl+A | Select all |
-| Ctrl+F | Search |
-| H | Toggle favourite |
+| F | Toggle favourite |
+| E | Edit |
+| Delete | Move to Recently Deleted |
+| Shift+Delete | Delete permanently (in Recently Deleted) |
 | Ctrl+N | New album |
-| Left / Right | Previous / next photo (in viewer) |
+| F2 | Rename the selected album |
+| Ctrl+Shift+S | Share |
+| Esc | Close the open dialog or leave selection mode |
 
 ## Storage
 
-Photos stores its database in `~/.local/share/sankasi/photos/`. Original files stay in their original locations; Photos only keeps thumbnails and metadata. You can change the import destination in Preferences.
+Photos keeps your albums and favourites in `~/.local/share/sankasi/photos/` and thumbnails in `~/.cache/sankasi/photos/`. Original files stay where they are; only imported pictures are copied.

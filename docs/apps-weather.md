@@ -6,28 +6,28 @@ slug: /apps/weather
 
 # Weather
 
-Weather shows current conditions and forecasts for your location and any saved cities. It uses open meteorological data sources and works offline with cached forecasts.
+Weather shows current conditions and forecasts for the cities you save. Forecasts come from Open-Meteo, which needs no account or key.
 
 ## Key tasks
 
-- **Current conditions:** the main view shows temperature, conditions icon and wind speed and direction for your current or selected location.
-- **Hourly forecast:** scroll horizontally through the next 24 hours of hourly forecasts with temperature, precipitation chance and conditions icons.
-- **Daily forecast:** the 10-day forecast lists daily highs, lows, precipitation chance and conditions. Click a day to see its hourly breakdown.
-- **Add locations:** tap the + button or use the search bar to add cities. Drag to reorder; swipe left to remove.
-- **Automatic location:** enable "Use My Location" in Preferences to show weather for where you are. Disable it to keep only manual locations.
-- **Units:** switch between metric (°C, km/h) and imperial (°F, mph) in Preferences.
+- **Current conditions:** the main view shows the temperature, a conditions icon, a short description, the day's high and low, and the wind speed.
+- **Hourly forecast:** scroll sideways through the next 24 hours, with the temperature and a conditions icon for each hour.
+- **Daily forecast:** the 10-day list shows each day's conditions, high and low. Click a day to see its chance of precipitation and wind.
+- **Add locations:** type a city name in the search bar in the sidebar and press Enter. In this alpha, search knows a small set of cities, including London, Paris, New York, Tokyo, Sydney, Mumbai, Chennai and Reykjavik.
+- **Manage locations:** drag a city to reorder it. Swipe it to the left, or click its trash icon, to remove it.
+- **Units:** switch between Metric (°C, km/h) and Imperial (°F, mph) with the control at the top right.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Ctrl+F | Search locations |
-| Left / Right | Previous / next saved location |
-| H | Toggle hourly / daily view |
-| R | Refresh forecast |
-| A | Add new location |
-| Delete | Remove selected location |
+| Ctrl+F | Search for a city |
+| Ctrl+R | Refresh the forecast |
+| Ctrl+, | Open Weather Settings |
+| Left / Right | Move between hours in the hourly forecast |
+| Up / Down | Move between days in the daily forecast |
+| Esc | Close Settings or stop searching |
 
 ## Data sources
 
-Weather fetches data from Open-Meteo by default. Forecasts are cached locally and refresh every 30 minutes when online. Last-updated time is shown at the bottom of the forecast view.
+Weather fetches data from Open-Meteo by default. While the window is open, the forecast refreshes every 30 minutes. If the data is more than 2 hours old, an "Updated ... ago" note appears under the current conditions.

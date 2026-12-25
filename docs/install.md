@@ -47,7 +47,7 @@ Installed systems get updates from signed files that are published with each rel
 sudo apt update && sudo apt full-upgrade
 ```
 
-The update source is `https://github.com/Sankasi/sankasi-os/releases/download/apt/`; the address `https://apt.sankasi.com` forwards to the same files.
+The update source is `https://apt.sankasi.com/`.
 
 **Coming from alpha.13?** Its update source was a placeholder, so alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the [three steps in the release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) once. If alpha.13 ended on a black screen after automatic login, or has no Dock, Settings or Store, install alpha.14 from the ISO instead.
 

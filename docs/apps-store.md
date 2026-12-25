@@ -10,12 +10,12 @@ App Store is how you find, install and update software on Sankasi OS. It shows a
 
 ## Key tasks
 
-- **Browse:** explore categories such as Graphics, Office, Development, Games and Utilities, or scroll through featured and popular apps.
-- **Search:** type a name or keyword in the search bar to filter the catalogue instantly.
-- **Install:** click an app to see its details, then click Install. Flatpak apps may ask you to confirm the remote source.
-- **Update:** the Updates tab lists available updates for installed apps. Click Update All or update individual apps.
-- **Uninstall:** open an installed app's detail page and click Remove.
-- **Manage sources:** toggle Debian and Flathub sources in Settings to control which catalogues are searched.
+- **Browse:** use the sidebar to open Discover, Create, Work or Play, or pick a category: Office, Creative, Games, Developer, Utilities or Enterprise. Discover also shows featured, new and top free apps.
+- **Search:** type a name or keyword in the search field. Press Enter to open the first result.
+- **Install:** click an app to see its details, then click Install. Flatpak apps show the permissions they ask for before they install.
+- **Update:** the Updates page lists available updates for installed apps. Click Update All, or Update next to one app.
+- **Uninstall:** open Installed, click Remove next to the app and confirm.
+- **Manage sources:** open the Store's Settings button, choose Repositories, and turn software sources on or off.
 - **Local .deb files:** open a `.deb` file with App Store to review its contents and install it.
 
 ## Keyboard shortcuts
@@ -23,10 +23,13 @@ App Store is how you find, install and update software on Sankasi OS. It shows a
 | Shortcut | Action |
 | --- | --- |
 | Ctrl+F | Focus search bar |
-| Enter | Open selected app / confirm action |
-| Escape | Go back to previous view |
-| Tab | Move focus between UI elements |
+| Alt+Left | Go back to the previous page |
+| F5 | Refresh the catalogue |
+| Ctrl+R | Open Repositories |
+| Enter | Open the first search result, or press the focused button |
+| Escape | Leave an app page, or close a sheet |
+| Tab | Move focus between controls |
 
 ## Updates and notifications
 
-App Store checks for updates in the background and shows a badge on its launcher icon when updates are available. You can configure automatic update checks in Settings → Privacy & Security → Automatic Updates.
+App Store checks for updates in the background and shows a badge on the Updates row in its sidebar when updates are available. You can turn automatic security updates on or off in Settings → Privacy & Security.

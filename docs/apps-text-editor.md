@@ -6,42 +6,39 @@ slug: /apps/text-editor
 
 # Text Editor
 
-Text Editor is a lightweight editor for plain text files, code and configuration. It opens instantly, handles large files and supports syntax highlighting for common languages.
+Text Editor is a lightweight editor for plain text files, code and configuration. It opens a file from the command line or a file chooser and finds and replaces text.
 
 ## Key tasks
 
-- **Open files:** drag a file onto the window, use File → Open, or pass a path on the command line (`text-editor /path/to/file`).
-- **Create new files:** File → New or Ctrl+N opens a blank document. Save with Ctrl+S and choose a name and location.
-- **Edit text:** standard cut, copy, paste and undo/redo. Line numbers appear in the gutter when enabled.
-- **Find and replace:** Ctrl+F opens the search bar; Ctrl+H adds a replace field. Supports regular expressions.
-- **Syntax highlighting:** detected automatically from the file extension. Override it from the status bar if needed.
-- **Go to line:** Ctrl+G jumps to a specific line number.
-- **Word wrap:** toggle from the menu or press Alt+Z to wrap long lines without inserting line breaks.
-- **Encoding:** UTF-8 by default. Change encoding from File → Save As if the file uses a different charset.
+- **Open files:** use File → Open (Ctrl+O) to pick a file, choose one from File → Open Recent, or pass a path on the command line (`sankasi-text /path/to/file`). Save your changes first: Ctrl+O asks you to save before opening another file.
+- **Create new files:** Ctrl+N opens a new window with a blank document. Press Ctrl+S and enter a name and location to save it.
+- **Edit text:** standard cut, copy, paste and undo/redo. Tab inserts four spaces; Shift+Tab removes up to four.
+- **Find and replace:** Ctrl+F opens the find bar; Ctrl+H adds a replace field with Replace All.
+- **Word wrap:** turn Word Wrap on or off from the View menu in the top bar. The status bar shows "Wrap: On" or "Wrap: Off".
+- **Line numbers:** shown by default. Toggle them from the View menu or press Ctrl+Shift+L.
+- **Split view:** View → Split Right shows two panes side by side; View → Unsplit closes the second.
+- **Encoding:** the status bar shows the encoding and line ending. Click the encoding to cycle between UTF-8, UTF-16LE and ISO-8859-1, and click the line ending to switch between LF and CRLF. New documents use UTF-8.
+- **Print:** Ctrl+P opens the print dialog.
+- **Unsaved changes:** a dot in the window title shows unsaved changes. Closing the window asks whether to save.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Ctrl+N | New file |
+| Ctrl+N | New window |
 | Ctrl+O | Open file |
 | Ctrl+S | Save |
 | Ctrl+Shift+S | Save as |
-| Ctrl+W | Close tab |
+| Ctrl+P | Print |
+| Ctrl+W or Ctrl+Q | Close window |
 | Ctrl+Z | Undo |
-| Ctrl+Shift+Z | Redo |
+| Ctrl+Shift+Z or Ctrl+Y | Redo |
 | Ctrl+C | Copy |
 | Ctrl+X | Cut |
 | Ctrl+V | Paste |
 | Ctrl+A | Select all |
 | Ctrl+F | Find |
 | Ctrl+H | Find and replace |
-| Ctrl+G | Go to line |
-| Alt+Z | Toggle word wrap |
-| Ctrl++ | Increase font size |
-| Ctrl+- | Decrease font size |
-| Ctrl+0 | Reset font size |
-
-## Tabs
-
-Text Editor supports multiple files in one window. Ctrl+T opens a new tab; Ctrl+Tab cycles through open tabs. Unsaved changes are indicated with a dot on the tab.
+| Ctrl+Shift+L | Show or hide line numbers |
+| Ctrl+Home | Go to the start of the document |
+| Ctrl+End | Go to the end of the document |

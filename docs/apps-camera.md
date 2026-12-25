@@ -6,28 +6,29 @@ slug: /apps/camera
 
 # Camera
 
-Camera lets you take photos and record video using your computer's built-in webcam or any connected USB camera.
+Camera lets you take photos and record video using your computer's webcam.
 
 ## Key tasks
 
-- **Take a photo:** click the shutter button or press Space to capture a still image. Photos are saved to Pictures/Camera by default.
-- **Record video:** switch to Video mode using the mode selector, then click the record button or press Space to start and stop recording. Videos are saved to Videos/Camera.
-- **Switch cameras:** if multiple cameras are connected, use the camera selector in the top-right corner to choose which one to use.
-- **Timer:** enable the self-timer (3 s or 10 s) from the toolbar to take hands-free photos.
-- **Review:** click the thumbnail in the bottom-left corner to open the most recent capture in Image Viewer.
-- **Settings:** adjust resolution, frame rate and storage location in the preferences dialog (menu → Preferences).
+- **Take a photo:** click the shutter button or press Space or Enter to capture a still image. Photos are saved to Pictures/Camera by default.
+- **Record video:** switch to Video using the Photo / Video switch, then click the shutter button or press Space or Enter to start recording. Press it again to stop. Videos are saved to Videos/Camera.
+- **Microphone:** in Video mode, turn the microphone on or off before you start recording (press A).
+- **Timer:** click the gear button to open Camera Settings, then choose Off, 3 s or 10 s for the self-timer. The shutter then counts down before it captures.
+- **Review:** after you take a photo, a small thumbnail appears in the bottom-left corner for 3 seconds. Click it to open the photo in Image Viewer.
+- **Settings:** click the gear button to change the resolution, grid overlay, capture sound, front-camera mirroring and save location.
 
 ## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Space | Take photo / start-stop recording |
-| T | Toggle timer |
-| C | Switch camera |
-| V | Switch to video mode |
-| P | Switch to photo mode |
-| F | Toggle fullscreen preview |
+| Space or Enter | Take photo / start and stop recording |
+| V | Switch to Video |
+| P | Switch to Photo |
+| M | Mirror the preview |
+| G | Show or hide the grid |
+| A | Microphone on or off (Video mode) |
+| Tab | Move between controls |
 
 ## Privacy
 
-Camera requests permission before accessing your webcam. You can revoke access at any time in Settings → Privacy → Camera. The indicator light on your webcam turns on whenever the camera is active.
+Camera asks for permission before it uses your webcam. You can change this at any time in Settings → Privacy & Security → Camera.
