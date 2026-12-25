@@ -36,3 +36,7 @@ So far it has been tried on a recent Intel laptop (ASUS Zenbook S14), an older I
 ## How can I help?
 
 See [How to help](./contributing.md).
+
+## How do I update?
+
+Use the Store's Updates tab, or `sudo apt update && sudo apt full-upgrade` in Terminal. Updates come from `https://apt.sankasi.com/` as signed files. Systems installed from alpha.13 need a one-time change of the update source; see [Install](./install.md#stay-up-to-date).

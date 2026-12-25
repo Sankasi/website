@@ -78,7 +78,7 @@ The installer starts on its own. The [install guide](/docs/install) has the step
 
 ## Update from alpha.13
 
-alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the three steps in the release notes once; if it ended on a black screen after automatic login, install alpha.14 from the ISO. From alpha.14 on, updates come through the Store or `sudo apt update && sudo apt full-upgrade`. See [Install](/docs/install#stay-up-to-date).
+alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the three steps in the release notes once; the same steps work from a text console (Ctrl+Alt+F3) if alpha.13 ended on a black screen after automatic login. If alpha.13 has no Dock, Settings or Store, install alpha.14 from the ISO. From alpha.14 on, updates come through the Store or `sudo apt update && sudo apt full-upgrade`. See [Install](/docs/install#stay-up-to-date).
 
 ## Help and feedback
 
