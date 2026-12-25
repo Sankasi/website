@@ -70,6 +70,7 @@ const config: Config = {
           position: 'left',
           label: 'Docs',
         },
+        {to: '/company', label: 'Contact', position: 'left'},
         {to: '/download', label: 'Download', position: 'right'},
         {
           href: 'https://github.com/Sankasi',
@@ -93,9 +94,10 @@ const config: Config = {
         {
           title: 'Project',
           items: [
-            {label: 'Company', to: '/company'},
+            {label: 'Company and contact', to: '/company'},
             {label: 'Download', to: '/download'},
             {label: 'How to help', to: '/docs/contributing'},
+            {label: 'Licences', to: '/docs/licences'},
             {label: 'Trademark policy', to: '/docs/trademark'},
             {label: 'GitHub', href: 'https://github.com/Sankasi'},
           ],

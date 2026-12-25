@@ -29,6 +29,7 @@ const sidebars: SidebarsConfig = {
     },
     'troubleshooting',
     'contributing',
+    'licences',
     'trademark',
     'faq',
   ],
