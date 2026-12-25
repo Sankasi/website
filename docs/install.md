@@ -35,7 +35,6 @@ Sankasi OS installs on real laptops today, but it is early development software.
 | Laptop with Intel UHD 620 graphics | Test machine for alpha.14; on some builds the compositor fell back to CPU drawing |
 | Desktop PC with an NVIDIA RTX 2060 (4K, 144 Hz) | Runs; the compositor may fall back to CPU drawing |
 | Desktop PC with AMD graphics | Used to build and test; not an install report |
-| Dell Latitude 7300 (Intel UHD 620) | Installed with an early build in December; not tried again with alpha.14 |
 
 Other hardware has not been tested yet. Tell us how it runs on yours. This list will grow as more machines are tried.
 

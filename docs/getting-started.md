@@ -59,7 +59,7 @@ If the checksum or signature does not match, delete the ISO and download it agai
    sudo dd if=sankasi-os-0.1.0-alpha.14-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
    ```
 
-   Or use [balenaEtcher](https://etcher.balena.io/) for a graphical option on any platform.
+   Or use [balenaEtcher](https://etcher.io/) for a graphical option on any platform.
 
 2. Boot the target machine from the USB stick. You may need to disable Secure Boot or change the boot order in your firmware settings.
 3. The installer starts automatically.

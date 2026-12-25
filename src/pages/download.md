@@ -72,7 +72,7 @@ The installer starts on its own. The [install guide](/docs/install) has the step
 You need a USB stick of 4 GB or more. **Writing erases everything on the stick.** balenaEtcher and Rufus are free programs made by other people; they are not part of Sankasi OS.
 
 1. Download the ISO above and [check it](#check-the-download).
-2. Install a writing program: <a href="https://etcher.balena.io/" target="_blank" rel="noopener noreferrer">balenaEtcher</a> (Windows, Mac and Linux; recommended), or on Windows <a href="https://rufus.ie/en/" target="_blank" rel="noopener noreferrer">Rufus</a>.
+2. Install a writing program: <a href="https://etcher.io/" target="_blank" rel="noopener noreferrer">balenaEtcher</a> (Windows, Mac and Linux; recommended), or on Windows <a href="https://rufus.ie/en/" target="_blank" rel="noopener noreferrer">Rufus</a>.
 3. Write the ISO to the stick. In balenaEtcher: Flash from file, choose the ISO, Select target, choose the stick, Flash. In Rufus: choose the stick and the ISO, press START, and when Rufus asks how to write it choose **DD Image mode** (not ISO Image mode); that writes the ISO the same way our own tests do.
 
 Then restart the computer with the stick in and pick it from the boot menu (F12, F9, Esc or Del on most PCs).
@@ -84,7 +84,6 @@ Then restart the computer with the stick in and pick it from the boot menu (F12,
 | ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H) | Main test laptop for this alpha; installs from a USB stick in UEFI mode |
 | Laptop with Intel UHD 620 graphics | Test machine; the compositor fell back to CPU drawing on some builds |
 | Desktop PC with an NVIDIA RTX 2060 | Runs; the compositor may fall back to CPU drawing |
-| Dell Latitude 7300 (Intel UHD 620) | Installed with an early December build; not tried again with alpha.14 |
 
 ## Update from alpha.13
 
