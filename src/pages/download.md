@@ -92,4 +92,4 @@ alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps a
 ## Help and feedback
 
 - Ask questions and tell us how it runs on your machine on [Discord](https://discord.gg/kv3cA8s4N).
-- Report bugs on [GitHub](https://github.com/Sankasi/sankasi-os/issues). Include your hardware and the output of `sankasi-logs`.
+- Report bugs on [GitHub](https://github.com/Sankasi/sankasi-os/issues). Include your hardware and, from the **Logs** app, the lines around the time of the problem. Logs can contain notification titles and Wi-Fi names, so remove private lines first.
