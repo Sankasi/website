@@ -41,4 +41,4 @@ Image Viewer opens photos and graphics quickly with zoom, rotate and a details p
 
 ## Supported formats
 
-PNG and JPEG.
+PNG, JPEG, GIF (the first frame is shown), BMP, WebP and SVG. The format is recognised from the file, not from its name. Very large pictures (over 16,384 pixels on a side) and damaged files are refused with a message instead of opening.
