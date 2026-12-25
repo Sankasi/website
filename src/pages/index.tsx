@@ -98,7 +98,7 @@ function Apps(): ReactNode {
           <p className="sk-body">Explore the App Store and settings for appearance, displays, power and sound.</p>
         </div>
         <Gallery
-          ids={['store', 'settings-display', 'settings-power', 'settings-sound']}
+          ids={['store', 'settings-display', 'settings-battery', 'settings-sound']}
           wide={['store']}
           lightboxIds={galleryOrder}
         />

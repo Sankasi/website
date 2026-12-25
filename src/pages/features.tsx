@@ -87,7 +87,7 @@ export default function Features(): ReactNode {
                   Settings keeps each topic on its own page, with plain names and a short description at the top.
                 </p>
               </div>
-              <Gallery ids={['settings-display', 'settings-power', 'settings-sound']} />
+              <Gallery ids={['settings-display', 'settings-battery', 'settings-sound']} />
             </section>
 
             <section className={styles.block}>
