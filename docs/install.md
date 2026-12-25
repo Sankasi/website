@@ -17,7 +17,7 @@ Download `sankasi-os-0.1.0-alpha.14-amd64.iso` from the [Download](/download) pa
 
 ## Start the installer
 
-1. **Virtual machine:** create a 64-bit Linux VM with UEFI firmware, at least 4 GB of memory and a 32 GB disk, and attach the ISO as its CD/DVD drive. **Spare machine:** write the ISO to a USB stick of 4 GB or more (balenaEtcher, or `sudo dd if=sankasi-os-0.1.0-alpha.14-amd64.iso of=/dev/sdX bs=4M status=progress` on Linux, where `/dev/sdX` is the stick), then boot from it.
+1. **Virtual machine:** create a 64-bit Linux VM with UEFI firmware, at least 4 GB of memory and a 32 GB disk, and attach the ISO as its CD/DVD drive. **Spare machine:** write the ISO to a USB stick of 4 GB or more (see [Make the USB stick](/download#make-the-usb-stick): balenaEtcher or Rufus, or `sudo dd if=sankasi-os-0.1.0-alpha.14-amd64.iso of=/dev/sdX bs=4M status=progress` on Linux, where `/dev/sdX` is the stick), then boot from it.
 2. The installer starts on its own. Choose the language, the disk, the time zone and Wi-Fi, and create your account.
 3. Restart when it is done and remove the ISO or the stick.
 

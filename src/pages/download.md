@@ -63,9 +63,19 @@ To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.1
 ## Try it
 
 - **In a virtual machine:** create a 64-bit Linux VM with UEFI firmware, 4 GB of memory and a 32 GB disk, attach the ISO and start it.
-- **On a spare machine:** write the ISO to a USB stick of 4 GB or more with a tool such as balenaEtcher, or `dd` on Linux, then boot from the stick.
+- **On a spare machine:** make a USB stick as shown below, then boot from it.
 
 The installer starts on its own. The [install guide](/docs/install) has the steps.
+
+## Make the USB stick
+
+You need a USB stick of 4 GB or more. **Writing erases everything on the stick.** balenaEtcher and Rufus are free programs made by other people; they are not part of Sankasi OS.
+
+1. Download the ISO above and [check it](#check-the-download).
+2. Install a writing program: <a href="https://etcher.balena.io/" target="_blank" rel="noopener noreferrer">balenaEtcher</a> (Windows, Mac and Linux; recommended), or on Windows <a href="https://rufus.ie/en/" target="_blank" rel="noopener noreferrer">Rufus</a>.
+3. Write the ISO to the stick. In balenaEtcher: Flash from file, choose the ISO, Select target, choose the stick, Flash. In Rufus: choose the stick and the ISO, press START, and when Rufus asks how to write it choose **DD Image mode** (not ISO Image mode); that writes the ISO the same way our own tests do.
+
+Then restart the computer with the stick in and pick it from the boot menu (F12, F9, Esc or Del on most PCs).
 
 ## Tested hardware
 
