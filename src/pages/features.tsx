@@ -104,7 +104,7 @@ export default function Features(): ReactNode {
                 </Heading>
                 <p className="sk-body">
                   The installer walks through each step: welcome, installation choices, sharing a disk with another system,
-                  and creating your account. Public builds are not available yet.
+                  and creating your account.
                 </p>
               </div>
               <Gallery
@@ -121,7 +121,7 @@ export default function Features(): ReactNode {
                 The latest alpha is out.
               </Heading>
               <p className="sk-body">
-                Sankasi OS 0.1.0 Alpha 13 is an early alpha, not for daily use: try it in a virtual machine or on a spare
+                Sankasi OS 0.1.0 Alpha 14 is an early alpha, not for daily use: try it in a virtual machine or on a spare
                 machine.
               </p>
               <Link className="button button--primary button--lg" to="/download">

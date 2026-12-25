@@ -10,13 +10,13 @@ This guide walks you through downloading Sankasi OS, verifying the image, instal
 
 :::warning[Early alpha]
 
-Sankasi OS 0.1.0 Alpha 1 is early development software. Try it in a virtual machine or on a spare machine whose data you have backed up.
+Sankasi OS 0.1.0 Alpha 14 is early development software. Try it in a virtual machine or on a spare machine whose data you have backed up.
 
 :::
 
 ## Download the ISO
 
-Download `sankasi-os-0.1.0-alpha.13-amd64.iso` from the [Download](/download) page.
+Download `sankasi-os-0.1.0-alpha.14-amd64.iso` from the [Download](/download) page.
 
 ## Verify the download
 
@@ -56,7 +56,7 @@ If the checksum or signature does not match, delete the ISO and download it agai
 
    ```bash
    # Linux/macOS — replace /dev/sdX with your stick
-   sudo dd if=sankasi-os-0.1.0-alpha.13-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
+   sudo dd if=sankasi-os-0.1.0-alpha.14-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
    ```
 
    Or use [balenaEtcher](https://etcher.balena.io/) for a graphical option on any platform.
@@ -110,10 +110,10 @@ You can reopen Welcome at any time from the launcher to revisit these steps.
 Open **Terminal** and run:
 
 ```bash
-sudo apt update && sudo apt upgrade
+sudo apt update && sudo apt full-upgrade
 ```
 
-Or open the **Store** app and check the Updates tab for available updates.
+Or open the **Store** app and check the Updates tab for available updates. (Systems installed from alpha.13 need a one-time change of the update source first; see [Install](./install.md#stay-up-to-date).)
 
 We recommend checking for updates regularly during the alpha period, as fixes and improvements ship frequently.
 

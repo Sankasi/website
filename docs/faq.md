@@ -15,11 +15,11 @@ Qiaben Healthcare Solutions Pvt. Ltd., a company in Coimbatore, Tamil Nadu, Indi
 
 ## Can I use it today?
 
-Not yet. Sankasi OS installs and runs on real laptops, but it is in early development and not ready for daily use.
+Not for everyday work. Sankasi OS installs and runs on real laptops, but it is in early development and not ready for daily use.
 
 ## Where can I download it?
 
-The newest pre-release, Sankasi OS 0.1.0 Alpha 13, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
+The newest pre-release, Sankasi OS 0.1.0 Alpha 14, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
 
 ## Is it free?
 
@@ -31,7 +31,7 @@ No. Sankasi OS is developed privately. The installer images, packages and releas
 
 ## What hardware does it run on?
 
-So far it has been tested on generic Intel laptops. See [Install](./install.md#hardware-tested-so-far).
+So far it has been tried on a recent Intel laptop (ASUS Zenbook S14), an older Intel UHD 620 laptop, a desktop with an NVIDIA RTX 2060 and an AMD test machine. See [Install](./install.md#hardware-tested-so-far).
 
 ## How can I help?
 

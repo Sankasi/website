@@ -11,7 +11,7 @@ System Monitor shows real-time CPU, memory, disk and network usage with per-proc
 ## Key tasks
 
 - **Overview:** the main dashboard shows live graphs for CPU, memory, swap, disk I/O and network throughput. Each graph updates every second.
-- **Processes tab:** lists all running processes sorted by CPU or memory usage. Click a column header to sort. Select a process to see its full command line, open files, threads and resource history.
+- **Processes tab:** lists all running processes sorted by CPU or memory usage. Click a column header to sort. Select a process to see its command line, threads and resource history.
 - **End a process:** select a process and click End Process (or press Delete) to send SIGTERM. Use Force Stop to send SIGKILL if the process does not respond.
 - **Resources tab:** shows detailed CPU core utilisation, memory breakdown (used, cached, buffers, free), swap usage and per-interface network statistics.
 - **File systems tab:** lists mounted file systems with total size, used space, available space and mount point. Click a row to highlight it in Files.

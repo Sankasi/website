@@ -7,17 +7,17 @@ title: Install
 
 :::warning[Early alpha]
 
-Sankasi OS 0.1.0 Alpha 1 is an early alpha, not for daily use. Try it in a virtual machine or on a spare machine.
+Sankasi OS 0.1.0 Alpha 14 is an early alpha, not for daily use. Try it in a virtual machine or on a spare machine.
 
 :::
 
 ## Get the ISO
 
-Download `sankasi-os-0.1.0-alpha.13-amd64.iso` from the [Download](/download) page and check it there with `SHA256SUMS` and its signature.
+Download `sankasi-os-0.1.0-alpha.14-amd64.iso` from the [Download](/download) page and check it there with `SHA256SUMS` and its signature.
 
 ## Start the installer
 
-1. **Virtual machine:** create a 64-bit Linux VM with UEFI firmware, at least 4 GB of memory and a 32 GB disk, and attach the ISO as its CD/DVD drive. **Spare machine:** write the ISO to a USB stick of 2 GB or more (balenaEtcher, or `sudo dd if=sankasi-os-0.1.0-alpha.13-amd64.iso of=/dev/sdX bs=4M status=progress` on Linux, where `/dev/sdX` is the stick), then boot from it.
+1. **Virtual machine:** create a 64-bit Linux VM with UEFI firmware, at least 4 GB of memory and a 32 GB disk, and attach the ISO as its CD/DVD drive. **Spare machine:** write the ISO to a USB stick of 4 GB or more (balenaEtcher, or `sudo dd if=sankasi-os-0.1.0-alpha.14-amd64.iso of=/dev/sdX bs=4M status=progress` on Linux, where `/dev/sdX` is the stick), then boot from it.
 2. The installer starts on its own. Choose the language, the disk, the time zone and Wi-Fi, and create your account.
 3. Restart when it is done and remove the ISO or the stick.
 
@@ -31,11 +31,24 @@ Sankasi OS installs on real laptops today, but it is early development software.
 
 | Hardware | Status |
 | --- | --- |
-| Dell Latitude 7300 (Intel UHD 620) | Installs and runs |
-| Desktop PC with an NVIDIA RTX 2060 | Installs and runs; the compositor may fall back to CPU drawing |
+| ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H, 2880x1800 OLED) | Main test laptop for alpha.14; installs from a USB stick in UEFI mode |
+| Laptop with Intel UHD 620 graphics | Test machine for alpha.14; on some builds the compositor fell back to CPU drawing |
+| Desktop PC with an NVIDIA RTX 2060 (4K, 144 Hz) | Runs; the compositor may fall back to CPU drawing |
+| Desktop PC with AMD graphics | Used to build and test; not an install report |
+| Dell Latitude 7300 (Intel UHD 620) | Installed with an early build in December; not tried again with alpha.14 |
 
-Other hardware has not been tested yet. This list will grow as more machines are tried.
+Other hardware has not been tested yet. Tell us how it runs on yours. This list will grow as more machines are tried.
 
 ## Stay up to date
+
+Installed systems get updates from signed files that are published with each release. Open the **Store** and check the Updates tab, or run in Terminal:
+
+```bash
+sudo apt update && sudo apt full-upgrade
+```
+
+The update source is `https://github.com/Sankasi/sankasi-os/releases/download/apt/`; the address `https://apt.sankasi.com` forwards to the same files.
+
+**Coming from alpha.13?** Its update source was a placeholder, so alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the [three steps in the release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) once. If alpha.13 ended on a black screen after automatic login, or has no Dock, Settings or Store, install alpha.14 from the ISO instead.
 
 Watch the [Download](/download) page, follow the project on [GitHub](https://github.com/Sankasi), or join [Discord](https://discord.gg/kv3cA8s4N).

@@ -6,12 +6,12 @@ slug: /apps/music
 
 # Music
 
-Music plays your local audio library and streams from online services. It organises tracks by artist, album and genre with gapless playback and playlist support.
+Music plays your local audio library. It organises tracks by artist and album and supports playlists.
 
 ## Key tasks
 
 - **Play music:** click any track to start playback. Use the player bar at the bottom to pause, skip, seek and adjust volume.
-- **Browse library:** navigate by Artists, Albums, Songs or Genres in the sidebar. Click an album to see its tracks; click an artist to see all their albums.
+- **Browse library:** navigate by Artists, Albums or Songs in the sidebar. Click an album to see its tracks; click an artist to see all their albums.
 - **Playlists:** create playlists from the sidebar. Drag tracks into a playlist, or right-click a track and choose "Add to Playlist".
 - **Queue:** right-click a track and choose "Play Next" or "Add to Queue" to build a play queue without interrupting current playback.
 - **Search:** type in the search bar to find tracks, albums or artists by name.

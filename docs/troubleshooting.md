@@ -11,8 +11,10 @@ Sankasi OS is early alpha software. This page covers known hardware behaviour, c
 
 | Hardware | Status | Notes |
 | --- | --- | --- |
-| Dell Latitude 7300 (Intel UHD 620) | Installs and runs | Fully functional; Wi-Fi, graphics and audio work out of the box |
+| ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H) | Installs and runs | Main test laptop for alpha.14; sound needs the firmware that ships in the image |
+| Laptop with Intel UHD 620 graphics | Runs | Test machine; on some builds the compositor fell back to CPU drawing |
 | Desktop PC with NVIDIA RTX 2060 | Installs and runs | The compositor may fall back to CPU drawing; see [Graphics fallback](#graphics-fallback) below |
+| Dell Latitude 7300 (Intel UHD 620) | Installed with an early December build | Not tried again with alpha.14; Wi-Fi, graphics and audio were not re-checked |
 
 Other hardware has not been tested yet. If you try Sankasi OS on a different machine, please share your results on [Discord](https://discord.gg/kv3cA8s4N) or as a [GitHub issue](https://github.com/Sankasi/sankasi-os/issues).
 

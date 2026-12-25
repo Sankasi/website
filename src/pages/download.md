@@ -1,6 +1,6 @@
 ---
 title: Download
-description: Download Sankasi OS 0.1.0 Alpha 13, pre-release v0.1.0-alpha.13. An early alpha to try in a virtual machine or on a spare machine.
+description: Download Sankasi OS 0.1.0 Alpha 14, pre-release v0.1.0-alpha.14. An early alpha to try in a virtual machine or on a spare machine.
 ---
 
 # Download
@@ -11,28 +11,28 @@ description: Download Sankasi OS 0.1.0 Alpha 13, pre-release v0.1.0-alpha.13. An
 
 </div>
 
-## Sankasi OS 0.1.0 Alpha 13
+## Sankasi OS 0.1.0 Alpha 14
 
-Released on 18 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.13) for what works and the known issues, or see every [release](/releases) so far.
+Released on DATE-TBD (set by website-release.sh). Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) for what works and the known issues, or see every [release](/releases) so far.
 
 | File | Size | What it is |
 | --- | --- | --- |
-| [`sankasi-os-0.1.0-alpha.13-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-amd64.iso) | 1626 MiB (1,705,463,808 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
-| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/SHA256SUMS) | | Checksums of the release files |
-| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/SHA256SUMS.asc) | | Signature of the checksums |
-| [`sankasi-os-0.1.0-alpha.13-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-debs-amd64.tar) | 434 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
+| [`sankasi-os-0.1.0-alpha.14-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso) | SIZE-TBD MiB (BYTES-TBD bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
+| [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS) | | Checksums of the release files |
+| [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS.asc) | | Signature of the checksums |
+| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | SIZE-TBD MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
 
 SHA256 of the ISO:
 
 ```text
-76dfd10a8445421bd256e59b593f9aa62b76f359e949b7ac5801006c386efc56
+SHA256-TBD (set by website-release.sh)
 ```
 
 <div style={{display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap"}}>
 
-<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.13/sankasi-os-0.1.0-alpha.13-amd64.iso">Download the ISO (1626 MiB)</a>
+<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso">Download the ISO (SIZE-TBD MiB)</a>
 
-<a href="https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.13"><img src="https://img.shields.io/github/v/release/Sankasi/sankasi-os?label=release" alt="release" height="20" /></a>
+<a href="https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14"><img src="https://img.shields.io/github/v/release/Sankasi/sankasi-os?label=release" alt="release" height="20" /></a>
 
 <a href="https://github.com/Sankasi/sankasi-os/releases"><img src="https://img.shields.io/github/downloads/Sankasi/sankasi-os/total?label=downloads" alt="downloads" height="20" /></a>
 
@@ -56,14 +56,14 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 sha256sum -c SHA256SUMS --ignore-missing
 ```
 
-`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.13-amd64.iso: OK`. If either check fails, do not use the file.
+`gpg --verify` must say **Good signature from "Sankasi OS Archive Signing Key"** and show the fingerprint above, and `sha256sum` must print `sankasi-os-0.1.0-alpha.14-amd64.iso: OK`. If either check fails, do not use the file.
 
-To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.13-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.13-amd64.iso SHA256`. Compare the result with the SHA256 above.
+To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.14-amd64.iso`; on Windows, run `certutil -hashfile sankasi-os-0.1.0-alpha.14-amd64.iso SHA256`. Compare the result with the SHA256 above.
 
 ## Try it
 
 - **In a virtual machine:** create a 64-bit Linux VM with UEFI firmware, 4 GB of memory and a 32 GB disk, attach the ISO and start it.
-- **On a spare machine:** write the ISO to a USB stick of 2 GB or more with a tool such as balenaEtcher, or `dd` on Linux, then boot from the stick.
+- **On a spare machine:** write the ISO to a USB stick of 4 GB or more with a tool such as balenaEtcher, or `dd` on Linux, then boot from the stick.
 
 The installer starts on its own. The [install guide](/docs/install) has the steps.
 
@@ -71,8 +71,14 @@ The installer starts on its own. The [install guide](/docs/install) has the step
 
 | Hardware | Status |
 | --- | --- |
-| Dell Latitude 7300 (Intel UHD 620) | Installs and runs |
-| Desktop PC with an NVIDIA RTX 2060 | Installs and runs; the compositor may fall back to CPU drawing |
+| ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H) | Main test laptop for this alpha; installs from a USB stick in UEFI mode |
+| Laptop with Intel UHD 620 graphics | Test machine; the compositor fell back to CPU drawing on some builds |
+| Desktop PC with an NVIDIA RTX 2060 | Runs; the compositor may fall back to CPU drawing |
+| Dell Latitude 7300 (Intel UHD 620) | Installed with an early December build; not tried again with alpha.14 |
+
+## Update from alpha.13
+
+alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the three steps in the release notes once; if it ended on a black screen after automatic login, install alpha.14 from the ISO. From alpha.14 on, updates come through the Store or `sudo apt update && sudo apt full-upgrade`. See [Install](/docs/install#stay-up-to-date).
 
 ## Help and feedback
 

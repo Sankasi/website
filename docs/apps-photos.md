@@ -13,7 +13,7 @@ Photos organises your pictures and videos into a visual timeline with albums, fa
 - **Browse:** scroll through your photo library in timeline view, grouped by date. Click a thumbnail to open it full-size in Image Viewer.
 - **Albums:** create albums to group photos manually. Drag thumbnails into an album in the sidebar, or select photos and choose "Add to Album" from the menu.
 - **Favourites:** click the heart icon on any photo to mark it as a favourite. The Favourites album collects them automatically.
-- **Search:** type in the search bar to find photos by date, location (if geotagged) or file name.
+- **Search:** type in the search bar to find photos by date or file name.
 - **Import:** connect a camera or phone via USB and click Import in the sidebar to copy new photos into your library.
 - **Delete:** select photos and press Delete to move them to Trash. They remain in Trash until you empty it.
 - **Share:** right-click a photo and choose Share to send it via email, messaging or copy to clipboard.
