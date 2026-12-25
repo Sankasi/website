@@ -24,4 +24,4 @@ Fixes are welcome. Please sign off your commits (`git commit -s`) under the [Dev
 
 ## Licence
 
-The website code and content are licensed under the [Apache License 2.0](LICENSE). "Sankasi", "Sankasi OS" and the Sankasi logo are trademarks and are not covered by that licence. See the [trademark policy](https://sankasi.com/docs/trademark).
+The website code and content are licensed under the [Apache License 2.0](LICENSE). "Sankasi", "Sankasi OS" and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd. and are not covered by that licence. See the [trademark policy](https://sankasi.com/docs/trademark).

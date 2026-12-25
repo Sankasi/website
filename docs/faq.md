@@ -9,6 +9,10 @@ title: FAQ
 
 A calm, simple desktop operating system. It is Linux-based, with its own compositor, shell and core apps, written mostly in Rust.
 
+## Who makes it?
+
+Qiaben Healthcare Solutions Pvt. Ltd., a company in Coimbatore, Tamil Nadu, India. See [Company](/company).
+
 ## Can I use it today?
 
 Not yet. Sankasi OS installs and runs on real laptops, but it is in early development and not ready for daily use.

@@ -93,6 +93,7 @@ const config: Config = {
         {
           title: 'Project',
           items: [
+            {label: 'Company', to: '/company'},
             {label: 'Download', to: '/download'},
             {label: 'Contributing', to: '/docs/contributing'},
             {label: 'Trademark policy', to: '/docs/trademark'},
@@ -112,7 +113,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} The Sankasi OS project. Code licensed under Apache-2.0. Sankasi and the Sankasi logo are trademarks.`,
+      copyright: `© ${new Date().getFullYear()} Qiaben Healthcare Solutions Pvt. Ltd.<br />1/39, Veerappanur, Coimbatore, Tamil Nadu 641105, India<br />Code licensed under Apache-2.0. Sankasi and the Sankasi logo are trademarks of Qiaben Healthcare Solutions Pvt. Ltd.`,
     },
     prism: {
       theme: prismThemes.github,
