@@ -13,24 +13,24 @@ description: Download Sankasi OS 0.1.0 Alpha 14, pre-release v0.1.0-alpha.14. An
 
 ## Sankasi OS 0.1.0 Alpha 14
 
-Released on DATE-TBD (set by website-release.sh). Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) for what works and the known issues, or see every [release](/releases) so far.
+Released on 24 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) for what works and the known issues, or see every [release](/releases) so far.
 
 | File | Size | What it is |
 | --- | --- | --- |
-| [`sankasi-os-0.1.0-alpha.14-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso) | SIZE-TBD MiB (BYTES-TBD bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
+| [`sankasi-os-0.1.0-alpha.14-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso) | 1823 MiB (1,911,789,568 bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
 | [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS) | | Checksums of the release files |
 | [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS.asc) | | Signature of the checksums |
-| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | TARSIZE-TBD MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
+| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | TAR1823 MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
 
 SHA256 of the ISO:
 
 ```text
-SHA256-TBD (set by website-release.sh)
+7e46a53c1ff5038e96b4a2ca11e8e5ac0ccaec589ab6c15039f00330e1f0dec5
 ```
 
 <div style={{display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap"}}>
 
-<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso">Download the ISO (SIZE-TBD MiB)</a>
+<a className="button button--primary button--lg" href="https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso">Download the ISO (1823 MiB)</a>
 
 <a href="https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14"><img src="https://img.shields.io/github/v/release/Sankasi/sankasi-os?label=release" alt="release" height="20" /></a>
 

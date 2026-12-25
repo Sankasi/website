@@ -10,7 +10,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 
 ## Sankasi OS 0.1.0 Alpha 14
 
-DATE-TBD (set by website-release.sh) - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso)
+24 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso)
 
 - A Dock that shows running apps and minimises like the Mac
 - The shell and the apps are drawn by the graphics card, with smoother video and live display scale changes
