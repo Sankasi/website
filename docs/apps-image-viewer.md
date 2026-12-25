@@ -18,7 +18,7 @@ Image Viewer opens photos and graphics quickly with zoom, rotate and a details p
 - **Properties:** press I or click the info button to see the name, size, dimensions, date, camera and location of the picture.
 - **Delete:** press Delete and confirm to move the picture to Trash. Choose Undo to bring it back.
 - **Copy:** press Ctrl+C to copy the picture to the clipboard.
-- **Print:** press Ctrl+P to print the picture.
+- **Print:** press Ctrl+P to open the print window for the picture.
 - **Help:** press F1 to see the keyboard shortcuts.
 
 ## Keyboard shortcuts

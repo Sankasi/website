@@ -19,7 +19,7 @@ Text Editor is a lightweight editor for plain text files, code and configuration
 - **Line numbers:** shown by default. Toggle them from the View menu or press Ctrl+Shift+L.
 - **Split view:** View → Split Right shows two panes side by side; View → Unsplit closes the second.
 - **Encoding:** the status bar shows the encoding and line ending. Click the encoding to cycle between UTF-8, UTF-16LE and ISO-8859-1, and click the line ending to switch between LF and CRLF. New documents use UTF-8.
-- **Print:** Ctrl+P opens the print dialog.
+- **Print:** Ctrl+P opens the print window.
 - **Unsaved changes:** a dot in the window title shows unsaved changes. Closing the window asks whether to save.
 
 ## Keyboard shortcuts

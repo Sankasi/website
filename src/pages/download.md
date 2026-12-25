@@ -20,7 +20,7 @@ Released on DATE-TBD (set by website-release.sh). Read the [release notes](https
 | [`sankasi-os-0.1.0-alpha.14-amd64.iso`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso) | SIZE-TBD MiB (BYTES-TBD bytes) | Installer ISO for 64-bit PCs (UEFI and legacy BIOS) |
 | [`SHA256SUMS`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS) | | Checksums of the release files |
 | [`SHA256SUMS.asc`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/SHA256SUMS.asc) | | Signature of the checksums |
-| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | SIZE-TBD MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
+| [`sankasi-os-0.1.0-alpha.14-debs-amd64.tar`](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-debs-amd64.tar) | TARSIZE-TBD MiB | All `.deb` packages of this release (amd64, Debian 13, trixie) |
 
 SHA256 of the ISO:
 
@@ -78,7 +78,7 @@ The installer starts on its own. The [install guide](/docs/install) has the step
 
 ## Update from alpha.13
 
-alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the three steps in the release notes once; the same steps work from a text console (Ctrl+Alt+F3) if alpha.13 ended on a black screen after automatic login. If alpha.13 has no Dock, Settings or Store, install alpha.14 from the ISO. From alpha.14 on, updates come through the Store or `sudo apt update && sudo apt full-upgrade`. See [Install](/docs/install#stay-up-to-date).
+alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the steps in the release notes once; the same steps work from a text console (Ctrl+Alt+F3) if alpha.13 ended on a black screen after automatic login. If alpha.13 has no Dock, Settings or Store, install alpha.14 from the ISO. From alpha.14 on, updates come through the Store or `sudo apt update && sudo apt full-upgrade`. See [Install](/docs/install#stay-up-to-date).
 
 ## Help and feedback
 

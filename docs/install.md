@@ -49,6 +49,6 @@ sudo apt update && sudo apt full-upgrade
 
 The update source is `https://apt.sankasi.com/`.
 
-**Coming from alpha.13?** Its update source was a placeholder, so alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the [three steps in the release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) once. The same steps work from a text console (Ctrl+Alt+F3), so they also help if alpha.13 ended on a black screen after automatic login; if it has no Dock, Settings or Store, install alpha.14 from the ISO instead.
+**Coming from alpha.13?** Its update source was a placeholder, so alpha.13 cannot update by itself. If your alpha.13 desktop starts and its apps are there, follow the [steps in the release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) once. The same steps work from a text console (Ctrl+Alt+F3), so they also help if alpha.13 ended on a black screen after automatic login; if it has no Dock, Settings or Store, install alpha.14 from the ISO instead.
 
 Watch the [Download](/download) page, follow the project on [GitHub](https://github.com/Sankasi), or join [Discord](https://discord.gg/kv3cA8s4N).
