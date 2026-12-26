@@ -25,8 +25,8 @@ const s = (
 
 export const screens: Record<string, Screen> = Object.fromEntries(
   [
-    s('desktop', 'Sankasi desktop', 'The Sankasi OS desktop in the dark look: black top bar, flowing blue, teal, violet and pink wallpaper, and the Dock with Files, Terminal, Settings, App Store, Chrome, Downloads and Trash.', 1600, 900, 'Desktop'),
-    s('launcher', 'App launcher', 'The app launcher open at the top left of the desktop, with a search field, a grid of apps and the user name, quick links and power buttons along the bottom.', 1600, 900, 'Desktop'),
+    s('desktop', 'Sankasi desktop', 'The Sankasi OS desktop in the dark look: flowing blue, teal, violet and pink wallpaper and the Dock with Files, Terminal, Settings, App Store and more.', 1600, 870, 'Desktop'),
+    s('launcher', 'App launcher', 'The app launcher open at the top left of the desktop, with a search field, a grid of apps and the user name, quick links and power buttons along the bottom.', 1600, 870, 'Desktop'),
     s('launcher-detail', 'App launcher detail', 'Close-up of the app launcher: search field, grid of apps from App Store to YouTube, and the row with Asha, quick links, lock, sleep and power.', 800, 779, 'Desktop'),
     s('control-centre', 'Control Centre', 'The Control Centre opened from the top bar: Wi-Fi, Bluetooth, Airplane Mode, Do Not Disturb, Night Light, Dark Mode, Displays, Output, brightness and sound sliders and the user row.', 1600, 900, 'Desktop'),
     s('calendar', 'Calendar panel', 'The calendar panel opened from the clock in the top bar, showing December 2026 and the events still to come today.', 1600, 900, 'Desktop'),
@@ -35,7 +35,7 @@ export const screens: Record<string, Screen> = Object.fromEntries(
     s('side-by-side', 'Two windows side by side', 'Files and Text Editor snapped to the left and right halves of the screen with the Super and arrow keys.', 1600, 900, 'Desktop'),
     s('files-list', 'Files, list view', 'The Files app in the Documents folder in list view, with the sidebar of favourites, locations and tools.', 1600, 900, 'Apps and settings'),
     s('files-icons', 'Files, icon view', 'The Files app in icon view, showing twelve holiday photos with small previews.', 1600, 900, 'Apps and settings'),
-    s('terminal', 'Terminal', 'The Terminal in the Documents folder listing files and showing a text file.', 1600, 900, 'Apps and settings'),
+    s('terminal', 'Terminal', 'The Terminal in the dark Slate look with a Mac-style title row and two tabs.', 1600, 900, 'Apps and settings'),
     s('text', 'Text Editor', 'The Text Editor showing a short garden plan with line numbers and a status line.', 1600, 900, 'Apps and settings'),
     s('photos', 'Photos', 'The Photos app, Library view, with holiday photos grouped by day.', 1600, 900, 'Apps and settings'),
     s('store', 'App Store', 'The App Store showing the Discover page with a featured browser and Editors\' Choice apps.', 1600, 688, 'Apps and settings'),
@@ -71,6 +71,12 @@ export const screens: Record<string, Screen> = Object.fromEntries(
     s('settings-sound-light', 'Sound settings, light look', 'Settings, Sound page in the light look.', 1600, 900, 'Light look'),
     s('settings-battery-light', 'Battery settings, light look', 'Settings, Battery page in the light look.', 1600, 900, 'Light look'),
     s('settings-about-light', 'About this computer, light look', 'Settings, About page in the light look.', 1600, 900, 'Light look'),
+    s('top-bar-menu', 'Top bar menu', 'The View menu of Files open under the top bar, with the Files menus, shortcut hints and a highlighted row.', 780, 439, 'Desktop'),
+    s('print-to-pdf', 'Print to PDF', 'The print window of the Text Editor with Print to PDF chosen, copies, paper size, orientation, page range and margins.', 1600, 870, 'Apps and settings'),
+    s('pdf-saved', 'Saved PDF in Documents', 'The Files app in the Documents folder showing the PDF that Print to PDF saved, next to some text files.', 1600, 870, 'Apps and settings'),
+    s('settings-keyboard-layouts', 'Keyboard layouts', 'Settings, Keyboard page with the input sources English (US), Hindi and Tamil and a list of other layouts to add.', 1600, 870, 'Apps and settings'),
+    s('settings-keyboard-shortcuts', 'Keyboard shortcuts', 'Settings, Keyboard Shortcuts page with the Mac set chosen and the system and application shortcuts listed.', 1600, 870, 'Apps and settings'),
+    s('start-screen', 'Start screen', 'The Sankasi OS start screen: a small logo and one thin progress line on black.', 1600, 900, 'Login and installation'),
   ].map((x) => [x.id, x]),
 );
 
@@ -79,6 +85,7 @@ export const groups: ScreenGroup[] = ['Desktop', 'Apps and settings', 'Login and
 export const galleryOrder: string[] = [
   'desktop',
   'launcher',
+  'top-bar-menu',
   'control-centre',
   'calendar',
   'notifications',
@@ -87,6 +94,8 @@ export const galleryOrder: string[] = [
   'files-list',
   'files-icons',
   'terminal',
+  'print-to-pdf',
+  'pdf-saved',
   'text',
   'photos',
   'store',
@@ -96,7 +105,10 @@ export const galleryOrder: string[] = [
   'settings-sound',
   'settings-battery',
   'settings-about',
+  'settings-keyboard-layouts',
+  'settings-keyboard-shortcuts',
   'greeter',
+  'start-screen',
   'installer-welcome',
   'installer-disk',
   'installer-type',

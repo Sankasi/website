@@ -8,15 +8,42 @@ description: Every Sankasi OS release so far, newest first.
 
 Every Sankasi OS release so far, newest first. Every release is a pre-release: an early alpha, not for daily use.
 
+## Sankasi OS 0.1.0 Alpha 15
+
+26 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.15) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.15/sankasi-os-0.1.0-alpha.15-amd64.iso)
+
+- Terminal has a new look: the dark Slate colours, a Mac-style title row and tabs like Chrome's.
+- The logo in the top bar opens and closes the app launcher. The old system menu is gone; its actions are in the launcher.
+- The menus in the top bar are rebuilt: a menu stays open after a click, can have submenus and ticks, and opens its own panel.
+- 49 nature photos join the wallpaper collection (Settings > Wallpaper > Nature); the author and licence of every photo are in Settings > Legal.
+- A new start screen: a small logo and a thin progress line, nothing else.
+- The menu under the app's name in the top bar opens its own panel.
+- The login box now shows every time you start, and clicking a person's name on the login screen selects that person.
+- Switch User is hidden until it works. To change the person, log out and sign in as the other one: that works.
+- Two-finger scrolling on the touchpad moves pages at Mac speed in Chrome and Files (it was far too fast). In Files the mouse wheel now moves 3 rows a notch.
+- New installs start with the Sankasi picture and change the wallpaper every 30 minutes; switch it off in Settings > Wallpaper.
+- The Mac shortcut set is now the default (Command is the Super key). If you chose the Windows set before, you keep it, and Settings lets you change it. A notice tells you once.
+- Hindi, Tamil and the other Indian keyboard layouts are in Settings and the top bar.
+- Command+Delete in Files moves only the selected file to Trash (it could select and trash everything above it before).
+- In the Mac set, Command+Delete deletes to the start of the line only in a text field; everywhere else it is a plain Delete.
+- Files follows the shortcut set: in the Windows set Enter opens and F2 renames; in the Mac set Return renames and Command+O or Command+Down open. Several selected items all open, and Files asks first above ten.
+- Closing or quitting an app now always lets it ask about unsaved changes.
+- Settings > Updates shows the real update status and the last check; the made-up update card is gone.
+- Printing: "Print to PDF" is the first choice and saves a PDF in Documents. It needs no print service.
+- The print service (CUPS) is installed, so a real printer can be added. (Printing to a real printer is not tested yet.)
+- USB Maker (Linux): a small program that writes the installer to a USB stick in three steps. It comes from the Store and the apt repository, not on the ISO.
+- Your screen lock is stronger.
+
 ## Sankasi OS 0.1.0 Alpha 14
 
-24 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso)
+25 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.14) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.14/sankasi-os-0.1.0-alpha.14-amd64.iso)
 
-- A Dock that shows running apps and minimises like the Mac
-- The shell and the apps are drawn by the graphics card, with smoother video and live display scale changes
-- Chrome clicking, typing and pop-up fixes, and one title bar for every app
-- Installed systems update from signed release files
-- Installer fix for laptops that boot from USB in UEFI mode
+- Glossy Dock with real 3D icons, a Downloads stack and the genie effect
+- Shell and apps drawn on the graphics card, scale changes take effect at once
+- Installer starts on more laptops, silent start
+- Signed updates from apt.sankasi.com
+- Early alpha: use a VM or a spare laptop
+
 
 ## Sankasi OS 0.1.0 Alpha 13
 

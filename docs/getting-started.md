@@ -16,7 +16,7 @@ Sankasi OS 0.1.0 Alpha 14 is early development software. Try it in a virtual mac
 
 ## Download the ISO
 
-Download `sankasi-os-0.1.0-alpha.14-amd64.iso` from the [Download](/download) page.
+Download `sankasi-os-0.1.0-alpha.15-amd64.iso` from the [Download](/download) page.
 
 ## Verify the download
 
@@ -56,7 +56,7 @@ If the checksum or signature does not match, delete the ISO and download it agai
 
    ```bash
    # Linux/macOS — replace /dev/sdX with your stick
-   sudo dd if=sankasi-os-0.1.0-alpha.14-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
+   sudo dd if=sankasi-os-0.1.0-alpha.15-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
    ```
 
    Or use [balenaEtcher](https://etcher.io/) for a graphical option on any platform.

@@ -22,7 +22,8 @@ Files is the file manager for Sankasi OS. It lets you browse, open, copy, move a
 
 | Shortcut | Action |
 | --- | --- |
-| Enter | Open the selected folder; on a file, start renaming it |
+| Enter | Windows set: open the selected items. Mac set: Return renames the selected item (Ctrl+O and Command+Down open) |
+| Ctrl+O | Open the selected items; more than ten ask first |
 | Backspace | Go up one level |
 | Ctrl+N | New window |
 | Ctrl+Shift+N | New folder |

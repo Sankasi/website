@@ -19,7 +19,7 @@ Not for everyday work. Sankasi OS installs and runs on real laptops, but it is i
 
 ## Where can I download it?
 
-The newest pre-release, Sankasi OS 0.1.0 Alpha 14, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
+The newest pre-release, Sankasi OS 0.1.0 Alpha 15, is on the [Download](/download) page. It is an early alpha: try it in a virtual machine or on a spare machine.
 
 ## Is it free?
 
