@@ -10,7 +10,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 
 ## Sankasi OS 0.1.0 Alpha 15
 
-26 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.15) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.15/sankasi-os-0.1.0-alpha.15-amd64.iso)
+25 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.15) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.15/sankasi-os-0.1.0-alpha.15-amd64.iso)
 
 - Terminal has a new look: the dark Slate colours, a Mac-style title row and tabs like Chrome's.
 - The logo in the top bar opens and closes the app launcher. The old system menu is gone; its actions are in the launcher.

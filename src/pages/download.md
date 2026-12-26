@@ -13,7 +13,7 @@ description: Download Sankasi OS 0.1.0 Alpha 15, pre-release v0.1.0-alpha.15. An
 
 ## Sankasi OS 0.1.0 Alpha 15
 
-Released on 26 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.15) for what works and the known issues, or see every [release](/releases) so far.
+Released on 25 December 2026. Read the [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.15) for what works and the known issues, or see every [release](/releases) so far.
 
 | File | Size | What it is |
 | --- | --- | --- |
