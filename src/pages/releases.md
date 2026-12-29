@@ -8,6 +8,17 @@ description: Every Sankasi OS release so far, newest first.
 
 Every Sankasi OS release so far, newest first. Every release is a pre-release: an early alpha, not for daily use.
 
+## Sankasi OS 0.1.0 Alpha 16
+
+29 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.16) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.16/sankasi-os-0.1.0-alpha.16-amd64.iso)
+
+- Windows, the launcher, menus and top bar panels share one frosted glass look, also in full screen
+- System Monitor has new graphs: thin bright lines on black with a faint green grid
+- Menus open more smoothly on 120 Hz screens
+- Files starts lighter: it no longer searches the home folder the moment it opens
+- Remote desktop shows one mouse pointer and scales the whole desktop into the window
+
+
 ## Sankasi OS 0.1.0 Alpha 15
 
 25 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.15) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.15/sankasi-os-0.1.0-alpha.15-amd64.iso)
