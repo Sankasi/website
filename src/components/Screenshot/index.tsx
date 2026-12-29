@@ -1,7 +1,7 @@
 import type {CSSProperties, ReactNode} from 'react';
 import clsx from 'clsx';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import {screens} from '@site/src/data/screens';
+import {screens, SHOTS_VERSION} from '@site/src/data/screens';
 import styles from './styles.module.css';
 
 type Props = {
@@ -29,8 +29,8 @@ export default function Screenshot({
   onOpen,
 }: Props): ReactNode {
   const s = screens[id];
-  const full = useBaseUrl(`/img/screens/${id}.webp`);
-  const small = useBaseUrl(`/img/screens/${id}-thumb.webp`);
+  const full = useBaseUrl(`/img/screens/${id}.webp?v=${SHOTS_VERSION}`);
+  const small = useBaseUrl(`/img/screens/${id}-thumb.webp?v=${SHOTS_VERSION}`);
   const img = (
     <img
       src={thumb ? small : full}

@@ -139,3 +139,6 @@ export const galleryOrder: string[] = [
   'settings-battery-light',
   'settings-about-light',
 ];
+
+/** Changes with every release, so browsers load the new pictures at once. */
+export const SHOTS_VERSION = "alpha16b";

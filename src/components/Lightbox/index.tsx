@@ -1,6 +1,6 @@
 import {useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode} from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import {screens} from '@site/src/data/screens';
+import {screens, SHOTS_VERSION} from '@site/src/data/screens';
 import styles from './styles.module.css';
 
 type Props = {
@@ -81,7 +81,7 @@ export default function Lightbox({ids, index, onChange}: Props): ReactNode {
 
   if (index === null) return null;
   const s = screens[ids[index]];
-  const src = `${base}${s.id}.webp`;
+  const src = `${base}${s.id}.webp?v=${SHOTS_VERSION}`;
   const many = ids.length > 1;
 
   return (

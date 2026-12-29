@@ -34,7 +34,7 @@ function Hero(): ReactNode {
           </p>
         </div>
         <Screenshot
-          id="launcher"
+          id="photos"
           priority
           caption={false}
           className={styles.heroShot}
