@@ -52,22 +52,20 @@ function Features(): ReactNode {
         <FeatureRow
           eyebrow="Desktop"
           title="A clear place to begin."
-          shot="launcher-detail"
-          shotCaption="App launcher detail: search, apps and recents.">
+          shot="desktop">
           <p>Find apps in the launcher. Keep the desktop quiet and familiar.</p>
         </FeatureRow>
         <FeatureRow
           reverse
           eyebrow="Appearance"
           title="Make it feel like yours."
-          shot="settings-appearance"
-          detail="settings-wallpaper">
+          shot="settings-wallpaper">
           <p>Choose light or dark appearance, an accent colour and a wallpaper.</p>
         </FeatureRow>
         <FeatureRow
           eyebrow="Notifications"
           title="Keep updates together."
-          shot="notifications">
+          shot="control-centre">
           <p>Review notifications in one place, with Do Not Disturb close at hand.</p>
         </FeatureRow>
         <FeatureRow

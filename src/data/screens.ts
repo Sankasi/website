@@ -141,4 +141,4 @@ export const galleryOrder: string[] = [
 ];
 
 /** Changes with every release, so browsers load the new pictures at once. */
-export const SHOTS_VERSION = "alpha16b";
+export const SHOTS_VERSION = "alpha16c";
