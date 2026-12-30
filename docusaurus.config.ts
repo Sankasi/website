@@ -37,7 +37,13 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/Sankasi/website/tree/main/',
         },
-        blog: false,
+        blog: {
+          blogTitle: 'Sankasi OS blog',
+          blogDescription: 'News and guides about Sankasi OS, an early alpha Linux-based desktop written mostly in Rust.',
+          showReadingTime: true,
+          blogSidebarTitle: 'All posts',
+          blogSidebarCount: 'ALL',
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -70,6 +76,7 @@ const config: Config = {
           position: 'left',
           label: 'Docs',
         },
+        {to: '/blog', label: 'Blog', position: 'left'},
         {to: '/company', label: 'Contact', position: 'left'},
         {to: '/download', label: 'Download', position: 'right'},
         {
@@ -87,6 +94,7 @@ const config: Config = {
           items: [
             {label: 'Features', to: '/features'},
             {label: 'Screenshots', to: '/screenshots'},
+            {label: 'Blog', to: '/blog'},
             {label: 'Docs', to: '/docs/intro'},
             {label: 'FAQ', to: '/docs/faq'},
           ],
