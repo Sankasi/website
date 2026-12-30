@@ -154,7 +154,7 @@ function BuildStatus(): ReactNode {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="A calmer desktop"
+      title="Calm Linux desktop operating system"
       description="Sankasi OS is a Linux-based operating system with its own desktop and core apps, written mostly in Rust. In early development.">
       <Hero />
       <main>
