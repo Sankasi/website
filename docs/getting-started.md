@@ -29,7 +29,7 @@ sha256sum -c SHA256SUMS --ignore-missing
 Optionally verify the signature:
 
 ```bash
-gpg --verify SHA256SUMS.sig SHA256SUMS
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 If the checksum or signature does not match, delete the ISO and download it again.
