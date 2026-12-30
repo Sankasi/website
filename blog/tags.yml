@@ -1,0 +1,12 @@
+linux:
+  label: Linux
+  permalink: /linux
+  description: Posts about Sankasi OS as a Linux-based desktop.
+rust:
+  label: Rust
+  permalink: /rust
+  description: Posts about the Rust parts of Sankasi OS.
+alpha:
+  label: Alpha releases
+  permalink: /alpha
+  description: Posts about trying the early alpha releases.
