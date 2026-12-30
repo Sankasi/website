@@ -63,7 +63,7 @@ To check only the checksum on macOS, run `shasum -a 256 sankasi-os-0.1.0-alpha.1
 ## Try it
 
 - **In a virtual machine:** create a 64-bit Linux VM with UEFI firmware, 4 GB of memory and a 32 GB disk, attach the ISO and start it.
-- **On a spare machine:** write the ISO to a USB stick of 2 GB or more with a tool such as balenaEtcher, or `dd` on Linux, then boot from the stick.
+- **On a spare machine:** write the ISO to a USB stick of 4 GB or more with a tool such as balenaEtcher, or `dd` on Linux, then boot from the stick.
 
 The installer starts on its own. The [install guide](/docs/install) has the steps.
 

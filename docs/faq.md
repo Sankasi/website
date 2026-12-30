@@ -1,6 +1,7 @@
 ---
 sidebar_position: 5
 title: FAQ
+description: Answers about Sankasi OS, a Linux-based desktop operating system in early development. Who makes it, what it runs on, how to download, install and update it.
 ---
 
 # FAQ

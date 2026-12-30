@@ -10,7 +10,7 @@ This guide walks you through downloading Sankasi OS, verifying the image, instal
 
 :::warning[Early alpha]
 
-Sankasi OS 0.1.0 Alpha 14 is early development software. Try it in a virtual machine or on a spare machine whose data you have backed up.
+Sankasi OS 0.1.0 Alpha 16 is early development software. Try it in a virtual machine or on a spare machine whose data you have backed up.
 
 :::
 
