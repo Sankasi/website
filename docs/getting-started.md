@@ -11,13 +11,13 @@ This guide walks you through downloading Sankasi OS, verifying the image, instal
 
 :::warning[Early alpha]
 
-Sankasi OS 0.1.0 Alpha 16 is early development software. Try it in a virtual machine or on a spare machine whose data you have backed up.
+Sankasi OS 0.1.0 Alpha 17 is early development software. Try it in a virtual machine or on a spare machine whose data you have backed up.
 
 :::
 
 ## Download the ISO
 
-Download `sankasi-os-0.1.0-alpha.16-amd64.iso` from the [Download](/download) page.
+Download `sankasi-os-0.1.0-alpha.17-amd64.iso` from the [Download](/download) page.
 
 ## Verify the download
 
@@ -57,7 +57,7 @@ If the checksum or signature does not match, delete the ISO and download it agai
 
    ```bash
    # Linux/macOS — replace /dev/sdX with your stick
-   sudo dd if=sankasi-os-0.1.0-alpha.16-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
+   sudo dd if=sankasi-os-0.1.0-alpha.17-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
    ```
 
    Or use [balenaEtcher](https://etcher.io/) for a graphical option on any platform.

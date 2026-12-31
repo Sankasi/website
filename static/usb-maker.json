@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "serial": 3,
+  "generated": "2026-12-31",
+  "expires_unix": 0,
+  "releases": [
+    {
+      "id": "0.1.0-alpha.17",
+      "name": "Sankasi OS 0.1.0 Alpha 17",
+      "version": "0.1.0-alpha.17",
+      "channel": "alpha",
+      "date": "2026-12-31",
+      "notes": "",
+      "container": "raw",
+      "size": 1891733504,
+      "sha256": "85080d9e9b99c0af4ce7a1fcb8697a9ec653b70520b7cf12d265935a0ea98991",
+      "parts": [
+        {
+          "name": "sankasi-os-0.1.0-alpha.17-amd64.iso",
+          "url": "https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.17/sankasi-os-0.1.0-alpha.17-amd64.iso",
+          "size": 1891733504,
+          "sha256": "85080d9e9b99c0af4ce7a1fcb8697a9ec653b70520b7cf12d265935a0ea98991"
+        }
+      ]
+    },
+    {
+      "id": "0.1.0-alpha.16",
+      "name": "Sankasi OS 0.1.0 Alpha 16",
+      "version": "0.1.0-alpha.16",
+      "channel": "alpha",
+      "date": "2026-12-29",
+      "notes": "",
+      "container": "raw",
+      "size": 1876623360,
+      "sha256": "73f17e80dbdc1e7d9db054aaadcd4342fafa2a7e00cd596f3a3758b97602f200",
+      "parts": [
+        {
+          "name": "sankasi-os-0.1.0-alpha.16-amd64.iso",
+          "url": "https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.16/sankasi-os-0.1.0-alpha.16-amd64.iso",
+          "size": 1876623360,
+          "sha256": "73f17e80dbdc1e7d9db054aaadcd4342fafa2a7e00cd596f3a3758b97602f200"
+        }
+      ]
+    },
+    {
+      "id": "0.1.0-alpha.15",
+      "name": "Sankasi OS 0.1.0 Alpha 15",
+      "version": "0.1.0-alpha.15",
+      "channel": "alpha",
+      "date": "2026-12-26",
+      "notes": "",
+      "container": "raw",
+      "size": 1871542272,
+      "sha256": "8981737e2151f0a0003f8309da998b3abddafff46872627d4770565eb73ee257",
+      "parts": [
+        {
+          "name": "sankasi-os-0.1.0-alpha.15-amd64.iso",
+          "url": "https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.15/sankasi-os-0.1.0-alpha.15-amd64.iso",
+          "size": 1871542272,
+          "sha256": "8981737e2151f0a0003f8309da998b3abddafff46872627d4770565eb73ee257"
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,18 @@ description: Every Sankasi OS release so far, newest first.
 
 Every Sankasi OS release so far, newest first. Every release is a pre-release: an early alpha, not for daily use.
 
+## Sankasi OS 0.1.0 Alpha 17
+
+31 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.17) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.17/sankasi-os-0.1.0-alpha.17-amd64.iso)
+
+- The Dock rests: while nothing happens on it, it draws no pictures.
+- Scrolling in Text, Photos and System Monitor gives a picture for every wheel step.
+- On a laptop with a USB audio device the desktop no longer stops every second.
+- Firefox has one title row; the Remmina icon shows correctly in the tray; Bluetooth rests when nothing changes.
+- A closing window leaves no black pieces behind; Terminal letters have their normal size again.
+- Please try: clear-glass Dock, one-panel app menu, calmer wallpaper change, better Search, print window fit. The release notes list them.
+- Known: Chrome scrolls below 120 pictures a second; a wallpaper change or the first app start can make a short stop; two monitors on two graphics chips: only one works; side by side windows are not in; four graphics checks failed.
+
 ## Sankasi OS 0.1.0 Alpha 16
 
 29 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.16) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.16/sankasi-os-0.1.0-alpha.16-amd64.iso)
