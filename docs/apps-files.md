@@ -2,6 +2,7 @@
 sidebar_position: 10
 title: Files
 slug: /apps/files
+description: "Files, the Sankasi OS file manager: browse, copy, rename, search and delete files and folders, with keyboard shortcuts and sidebar locations."
 ---
 
 # Files

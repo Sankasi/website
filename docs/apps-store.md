@@ -2,6 +2,7 @@
 sidebar_position: 12
 title: App Store
 slug: /apps/store
+description: "The Sankasi OS App Store: find, install, update and remove apps from the Debian repositories and Flathub, and open local .deb files."
 ---
 
 # App Store

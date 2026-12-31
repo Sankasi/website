@@ -2,6 +2,7 @@
 sidebar_position: 26
 title: Maps
 slug: /apps/maps
+description: "Maps in Sankasi OS: browse street maps and download areas for offline use. Place search and directions are not available in this alpha."
 ---
 
 # Maps

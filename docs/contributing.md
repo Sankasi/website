@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: How to help
+description: "How to help Sankasi OS, an early alpha Linux-based desktop: test it on your hardware, report bugs, answer questions and improve the help pages."
 ---
 
 # How to help

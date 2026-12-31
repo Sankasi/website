@@ -2,6 +2,7 @@
 sidebar_position: 28
 title: Logs
 slug: /apps/logs
+description: "Logs in Sankasi OS: read journald system and app logs, filter by level, time or app, search, follow live and export to .txt or .json."
 ---
 
 # Logs

@@ -2,6 +2,7 @@
 sidebar_position: 29
 title: System Monitor
 slug: /apps/system-monitor
+description: "System Monitor in Sankasi OS: watch CPU, memory, disk, network and GPU use, end processes and control systemd services."
 ---
 
 # System Monitor

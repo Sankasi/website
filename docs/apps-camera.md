@@ -2,6 +2,7 @@
 sidebar_position: 21
 title: Camera
 slug: /apps/camera
+description: "Camera in Sankasi OS: take photos and record video with your webcam, use the self-timer and control camera permission."
 ---
 
 # Camera

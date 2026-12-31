@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: Install
+description: "Install the Sankasi OS early alpha in a virtual machine or on a spare PC: what you need, how to start the installer and the hardware tested so far."
 ---
 
 # Install

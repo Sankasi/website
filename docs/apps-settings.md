@@ -2,6 +2,7 @@
 sidebar_position: 11
 title: Settings
 slug: /apps/settings
+description: "Settings in Sankasi OS: appearance, display, sound, keyboard, network, privacy, accessibility and user accounts, with keyboard shortcuts."
 ---
 
 # Settings
