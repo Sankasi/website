@@ -2,6 +2,7 @@
 sidebar_position: 14
 title: Text Editor
 slug: /apps/text-editor
+description: "Text Editor in Sankasi OS: edit plain text and code with find and replace, split view, line numbers and encoding options. Keyboard shortcuts."
 ---
 
 # Text Editor

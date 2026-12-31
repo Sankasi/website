@@ -2,6 +2,7 @@
 sidebar_position: 3
 title: Getting Started
 slug: /getting-started
+description: "Getting started with the Sankasi OS alpha: download and verify the ISO, install in a virtual machine or from USB, log in, set up and update."
 ---
 
 # Getting Started
@@ -52,7 +53,7 @@ If the checksum or signature does not match, delete the ISO and download it agai
 
 ## Install from a USB stick
 
-1. Write the ISO to a USB stick of at least **2 GB**:
+1. Write the ISO to a USB stick of at least **4 GB**:
 
    ```bash
    # Linux/macOS — replace /dev/sdX with your stick

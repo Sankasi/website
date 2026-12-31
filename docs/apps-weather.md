@@ -2,6 +2,7 @@
 sidebar_position: 27
 title: Weather
 slug: /apps/weather
+description: "Weather in Sankasi OS: current conditions, hourly and 10-day forecasts for saved cities, using Open-Meteo with no account or key."
 ---
 
 # Weather

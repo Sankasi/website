@@ -2,6 +2,7 @@
 sidebar_position: 20
 title: Calendar
 slug: /apps/calendar
+description: "Calendar in Sankasi OS: month, week and day views, multiple calendars, recurring events, .ics import and keyboard shortcuts."
 ---
 
 # Calendar

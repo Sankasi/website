@@ -2,6 +2,7 @@
 sidebar_position: 25
 title: Music
 slug: /apps/music
+description: "Music in Sankasi OS: play your local audio library with albums, playlists and a queue. Plays MP3, FLAC, AAC, Ogg Vorbis, Opus and WAV."
 ---
 
 # Music

@@ -2,6 +2,7 @@
 sidebar_position: 22
 title: Clock
 slug: /apps/clock
+description: "Clock in Sankasi OS: world clock, alarms, timers and stopwatch with lap export, plus keyboard shortcuts."
 ---
 
 # Clock

@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: Introduction
 slug: /intro
+description: "What Sankasi OS is: an early alpha, Linux-based desktop operating system with its own compositor, shell and core apps, written mostly in Rust."
 ---
 
 # Introduction

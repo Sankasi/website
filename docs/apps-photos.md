@@ -2,6 +2,7 @@
 sidebar_position: 24
 title: Photos
 slug: /apps/photos
+description: "Photos in Sankasi OS: a picture library with albums, favourites, slideshow, import and 30-day recovery of deleted pictures."
 ---
 
 # Photos

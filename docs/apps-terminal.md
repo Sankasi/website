@@ -2,6 +2,7 @@
 sidebar_position: 13
 title: Terminal
 slug: /apps/terminal
+description: "Terminal in Sankasi OS: run commands, manage packages, use tabs and profiles, copy and paste, and search scrollback, with keyboard shortcuts."
 ---
 
 # Terminal

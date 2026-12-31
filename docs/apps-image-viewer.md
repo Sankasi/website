@@ -2,6 +2,7 @@
 sidebar_position: 23
 title: Image Viewer
 slug: /apps/image-viewer
+description: "Image Viewer in Sankasi OS: open pictures, zoom, rotate, view file details and delete, with supported formats and keyboard shortcuts."
 ---
 
 # Image Viewer

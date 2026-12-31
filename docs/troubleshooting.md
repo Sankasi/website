@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: Troubleshooting
+description: "Troubleshooting the Sankasi OS early alpha: tested hardware, known problems, Wi-Fi, graphics fallback, clock sync and how to report a bug."
 ---
 
 # Troubleshooting
