@@ -119,7 +119,7 @@ export default function Home(): ReactNode {
   ['apps', ...groups.map((g) => g.id)].forEach((id) => links.collectAnchor(id));
   return (
     <Layout
-      title="Brilliantly simple"
+      title="Brilliantly simple operating system for your PC"
       description="Sankasi OS is a brilliantly simple operating system for your PC, with its own desktop and a whole family of apps: every day, office, photo, film and sound, 3D and business.">
       <main className={clsx('sk-home', styles.home)}>
         <Stage />

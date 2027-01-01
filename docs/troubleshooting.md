@@ -10,38 +10,34 @@ Sankasi OS is early alpha software. This page covers known hardware behaviour, c
 
 ## Tested hardware
 
+Tested with Alpha 17:
+
 | Hardware | Status | Notes |
 | --- | --- | --- |
-| ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H) | Installs and runs | Main test laptop for alpha.14; sound needs the firmware that ships in the image |
-| Laptop with Intel UHD 620 graphics | Runs | Test machine; on some builds movement was slower |
-| Desktop PC with NVIDIA RTX 2060 | Installs and runs | Movement can be slower; see [Graphics fallback](#graphics-fallback) below |
+| ASUS laptop with Intel Panther Lake graphics | Runs | Main test laptop, 2880x1800 at 120 Hz |
+| Desktop PC with NVIDIA GeForce RTX 4080 SUPER and Intel UHD Graphics 770 | Runs | With two monitors on two graphics chips only one works |
+| Dell Latitude 7300 with Intel UHD Graphics 620 | Installer starts | Started from the installer, not installed. Screen, sound, Wi-Fi and touchpad were found |
+| Virtual machines | Installs and runs | UEFI, UEFI with Secure Boot, and legacy BIOS |
 
-Other hardware has not been tested yet. If you try Sankasi OS on a different machine, please share your results on [Discord](https://discord.gg/kv3cA8s4N) or as a [GitHub issue](https://github.com/Sankasi/sankasi-os/issues).
+The first two were updated to Alpha 17, not installed from its installer. No AMD graphics card was tested with Alpha 17. If you try Sankasi OS on a different machine, please share your results on [Discord](https://discord.gg/kv3cA8s4N) or as a [GitHub issue](https://github.com/Sankasi/sankasi-os/issues).
 
-## Known problems in Alpha 14
+## Known problems in Alpha 17
 
-We plan to fix these in the coming alphas.
+- **Backups:** the Backups page in Settings speaks of automatic copies, but none are made yet. Keep your own copies of important files.
+- **Chrome:** scrolling stays below 120 pictures a second, and screen sharing is not ready yet.
+- **Short stops:** changing the wallpaper, or starting the first app after you log in, can make the desktop stop for a moment.
+- **Two monitors on two different graphics chips:** only one of them works.
+- **Two monitors of different size:** moving windows is slow on the second one.
+- **Unplugging the main monitor** while a second one runs: its windows stay on it until you plug it in again.
+- **Windows side by side** are not in yet.
+- **PDF files** open in Chrome instead of Document Viewer when Chrome is installed.
+- **Printing** to a real printer is not tested yet. Use Print to PDF for now.
+- **Maps** shows the map and offline areas only. Place search and directions are not available yet.
+- **Chrome in a virtual machine** can show an empty strip at the right or bottom after you leave full screen. Press Ctrl+R in Chrome to redraw it.
+- **Adding a user** in Settings asks for your password twice. Type it both times.
+- **Graphics:** four of our graphics checks failed with this release.
 
-- **Dock:** turning Dock hiding on or off reacts slowly: it can take 12 to 15 seconds before the Dock hides or comes back.
-- **All-windows view:** if you hold Super for a moment the shortcut sheet can appear on top of it.
-- **Printing does not work yet:** the print window opens but says that the print service is unavailable. Planned for the next alpha.
-- **Screen sharing in Chrome** is not ready yet: sharing a window or the screen can fail.
-- **Settings > Updates** shows an example update that is not real. Use the Store's Updates tab or `apt`.
-- **Terminal:** dragging the empty title area opens a new tab instead of moving the window; the Tab key's suggestions can stay on the screen after Enter.
-- **Top bar menus:** the menus in the top bar (File, Edit, View) do not always open (seen on one laptop, cause not known yet).
-- **Green window button:** it maximises the window. Full screen is on Alt+click on the green button and on Super+F, and is not polished yet; a better full screen comes with the next alpha.
-- **Maps** shows the map and offline areas only: place search and directions are not available yet (the app says so).
-- **Chrome:** at display scale 1.25 a Chrome window can fail to appear. If it does, set the scale back to 1x or 1.5x.
-- **Files:** dropping a file on a folder can say it worked without copying; the list can open scrolled half way down; the right-click menu is long.
-- **Apps:** Ctrl+Q does not close the window in some apps; the Store's Discover page has an empty area and cut-off categories; some app windows have an unpainted dark band at the bottom on an AMD test machine.
-- **Speed at fractional display scales** (1.25, 1.5, 1.75) on a 2880x1800 laptop: animations can stutter; typing in Text redraws too much of the screen.
-- **Intel PCs:** the desktop can fall back to CPU drawing (slower); the screen-sharing consent panel can be black.
-- **NVIDIA:** movement can be slower.
-- **Power:** on some laptops a still desktop still wakes the processor too often.
-- **Keyring:** with automatic login the keyring asks for its password the first time an app needs it.
-- **Wi-Fi:** slow on the MediaTek MT7925 (Wi-Fi 7) card.
-- **Not tested:** legacy BIOS boot on real hardware. The update from alpha.13 was rehearsed in a virtual machine, not on a real PC.
-- The installer was started on one real laptop (Dell, Intel UHD 620 graphics) before this release. Complete installs were tested in virtual machines only.
+The [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.17) say what is new, and [Releases](/releases) lists every version.
 
 ## Wi-Fi
 
