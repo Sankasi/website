@@ -389,3 +389,11 @@ a:focus-visible,
     line-height: 27px;
   }
 }
+
+/* The front page is always dark; the bar lies on it like glass. */
+html:has(.sk-home) { background: #040409; }
+html:has(.sk-home) .navbar { background: #04040999; backdrop-filter: blur(20px) saturate(1.4); border-bottom: 0; box-shadow: none; --ifm-navbar-link-color: #f4f6f9; --ifm-navbar-link-hover-color: #9dbdff; color: #f4f6f9; }
+html:has(.sk-home) .navbar__title, html:has(.sk-home) .navbar__brand, html:has(.sk-home) .navbar__toggle { color: #f4f6f9; }
+html:has(.sk-home) .main-wrapper { background: #040409; }
+html:has(.sk-home) .footer { background: #040409; --ifm-footer-color: #b4bccb; --ifm-footer-link-color: #b4bccb; --ifm-footer-link-hover-color: #fff; --ifm-footer-title-color: #f4f6f9; color: #b4bccb; border-top: 1px solid #1d212b; }
+html:has(.sk-home) .footer__copyright { color: #8f98a8; }

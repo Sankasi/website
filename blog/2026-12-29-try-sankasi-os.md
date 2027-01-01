@@ -14,7 +14,7 @@ Sankasi OS is a new operating system for your PC, with its own desktop and its o
 
 The desktop and the core apps are made for Sankasi OS, so they look and behave alike. The aim is a clear, familiar desktop with one clear way to do each thing.
 
-The apps include [Files](/docs/apps/files), [Settings](/docs/apps/settings), an [App Store](/docs/apps/store), [Terminal](/docs/apps/terminal), a [Text Editor](/docs/apps/text-editor), [Calendar](/docs/apps/calendar), [Photos](/docs/apps/photos), [Music](/docs/apps/music) and [System Monitor](/docs/apps/system-monitor). You can see how it looks on the [screenshots page](/screenshots).
+The apps include [Files](/docs/apps/files), [Settings](/docs/apps/settings), an [App Store](/docs/apps/store), [Terminal](/docs/apps/terminal), a [Text Editor](/docs/apps/text-editor), [Calendar](/docs/apps/calendar), [Photos](/docs/apps/photos), [Music](/docs/apps/music) and [System Monitor](/docs/apps/system-monitor). See them on the [front page](/#apps).
 
 It is made by Qiaben Healthcare Solutions Pvt. Ltd. The alpha releases are free to download and try. The source code of Sankasi OS is developed privately; the [FAQ](/docs/faq) and [licences page](/docs/licences) explain what is published and under which licences.
 

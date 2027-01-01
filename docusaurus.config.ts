@@ -65,10 +65,10 @@ const config: Config = {
         height: 32,
       },
       items: [
-        {to: '/features', label: 'Features', position: 'left'},
-        {to: '/screenshots', label: 'Screenshots', position: 'left'},
+        {to: '/#apps', label: 'Apps', position: 'left', activeBaseRegex: '^$'},
+        {to: '/#office', label: 'Office', position: 'left', activeBaseRegex: '^$'},
+        {to: '/platform', label: 'Business', position: 'left'},
         {to: '/releases', label: 'Releases', position: 'left'},
-        {to: '/platform', label: 'Platform', position: 'left'},
         {
           type: 'docSidebar',
           sidebarId: 'docsSidebar',
@@ -91,8 +91,8 @@ const config: Config = {
         {
           title: 'Explore',
           items: [
-            {label: 'Features', to: '/features'},
-            {label: 'Screenshots', to: '/screenshots'},
+            {label: 'Apps', to: '/#apps'},
+            {label: 'Business', to: '/platform'},
             {label: 'Blog', to: '/blog'},
             {label: 'Docs', to: '/docs/intro'},
             {label: 'FAQ', to: '/docs/faq'},

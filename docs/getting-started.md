@@ -69,8 +69,6 @@ If the checksum or signature does not match, delete the ISO and download it agai
 
 The installer guides you through four screens:
 
-![Installer welcome screen](/img/screens/installer-welcome.webp)
-
 1. **Language** — choose your preferred language.
 2. **Installation type** — erase the entire disk or install alongside another operating system.
 3. **Account** — enter your full name, username, password and computer name.
@@ -81,8 +79,6 @@ When the installer finishes, restart the machine and remove the ISO or USB stick
 ## First login
 
 After rebooting, the greeter shows your user account. Enter your password and press Enter to log in.
-
-![Desktop after first login](/img/screens/getting-started-desktop.png)
 
 You land on the desktop with the top bar, launcher and core apps ready to use.
 
@@ -98,11 +94,7 @@ The Welcome app opens automatically on first login. It walks you through initial
 6. **Privacy** — review telemetry and location settings.
 7. **Wi-Fi** — connect to a wireless network.
 
-![Welcome language step](/img/screens/getting-started-welcome-language.png)
-
 When you reach the final screen, click **Done** to close Welcome and start using Sankasi OS.
-
-![Welcome complete](/img/screens/getting-started-welcome-done.png)
 
 You can reopen Welcome at any time from the launcher to revisit these steps.
 
