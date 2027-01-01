@@ -1,18 +1,18 @@
 ---
-slug: try-sankasi-os-linux-desktop-written-in-rust
-title: "Sankasi OS: try a new Linux desktop written in Rust"
-description: "What Sankasi OS is, what is new in Alpha 16, and how to try this early Linux desktop, written mostly in Rust, safely in a virtual machine."
+slug: try-sankasi-os
+title: "Sankasi OS: how to try it safely"
+description: "What Sankasi OS is, what is new in Alpha 16, and how to try this early desktop safely in a virtual machine."
 date: 2026-12-29
-tags: [linux, rust, alpha]
+tags: [alpha]
 ---
 
-Sankasi OS is a new Linux-based desktop operating system with its own compositor, shell and core apps, written mostly in Rust. It is an **early alpha**: interesting to try, not ready for daily use. This post explains what it is and how to try it without risking your main computer.
+Sankasi OS is a new operating system for your PC, with its own desktop and its own apps. It is an **early alpha**: interesting to try, not ready for daily use. This post explains what it is and how to try it without risking your main computer.
 
 {/* truncate */}
 
 ## What is Sankasi OS?
 
-Sankasi OS is built on a Debian 13 base. The desktop on top is its own: the Wayland compositor, the shell and the core apps are made for Sankasi OS rather than assembled from an existing desktop environment. The aim is a calm, familiar desktop with one clear way to do each thing.
+The desktop and the core apps are made for Sankasi OS, so they look and behave alike. The aim is a calm, familiar desktop with one clear way to do each thing.
 
 The apps include [Files](/docs/apps/files), [Settings](/docs/apps/settings), an [App Store](/docs/apps/store), [Terminal](/docs/apps/terminal), a [Text Editor](/docs/apps/text-editor), [Calendar](/docs/apps/calendar), [Photos](/docs/apps/photos), [Music](/docs/apps/music) and [System Monitor](/docs/apps/system-monitor). You can see how it looks on the [screenshots page](/screenshots).
 
@@ -32,7 +32,7 @@ Every earlier version is on the [releases page](/releases).
 
 ## Before you start: it is an alpha
 
-Things will break, and an update may need a reinstall. Never install it on a computer whose data you need. Hardware testing so far is limited to a few machines, and on some graphics hardware, including NVIDIA cards and some Intel graphics, the compositor can fall back to drawing on the processor, which is slower.
+Things will break, and an update may need a reinstall. Never install it on a computer whose data you need. Hardware testing so far is limited to a few machines, and on some graphics hardware, including NVIDIA cards and some Intel graphics, movement can be slower.
 
 Read the known issues in the [Alpha 16 release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.16) before you install.
 

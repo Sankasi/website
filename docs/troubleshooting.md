@@ -13,8 +13,8 @@ Sankasi OS is early alpha software. This page covers known hardware behaviour, c
 | Hardware | Status | Notes |
 | --- | --- | --- |
 | ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H) | Installs and runs | Main test laptop for alpha.14; sound needs the firmware that ships in the image |
-| Laptop with Intel UHD 620 graphics | Runs | Test machine; on some builds the compositor fell back to CPU drawing |
-| Desktop PC with NVIDIA RTX 2060 | Installs and runs | The compositor may fall back to CPU drawing; see [Graphics fallback](#graphics-fallback) below |
+| Laptop with Intel UHD 620 graphics | Runs | Test machine; on some builds movement was slower |
+| Desktop PC with NVIDIA RTX 2060 | Installs and runs | Movement can be slower; see [Graphics fallback](#graphics-fallback) below |
 
 Other hardware has not been tested yet. If you try Sankasi OS on a different machine, please share your results on [Discord](https://discord.gg/kv3cA8s4N) or as a [GitHub issue](https://github.com/Sankasi/sankasi-os/issues).
 
@@ -36,7 +36,7 @@ We plan to fix these in the coming alphas.
 - **Apps:** Ctrl+Q does not close the window in some apps; the Store's Discover page has an empty area and cut-off categories; some app windows have an unpainted dark band at the bottom on an AMD test machine.
 - **Speed at fractional display scales** (1.25, 1.5, 1.75) on a 2880x1800 laptop: animations can stutter; typing in Text redraws too much of the screen.
 - **Intel PCs:** the desktop can fall back to CPU drawing (slower); the screen-sharing consent panel can be black.
-- **NVIDIA:** the compositor may fall back to CPU drawing.
+- **NVIDIA:** movement can be slower.
 - **Power:** on some laptops a still desktop still wakes the processor too often.
 - **Keyring:** with automatic login the keyring asks for its password the first time an app needs it.
 - **Wi-Fi:** slow on the MediaTek MT7925 (Wi-Fi 7) card.
@@ -54,7 +54,7 @@ Wi-Fi should connect during installation and after first boot. If it does not:
 
 ## Graphics fallback
 
-On some NVIDIA GPUs the Wayland compositor cannot use hardware acceleration and falls back to CPU drawing. Symptoms include sluggish window movement and high CPU usage by the compositor process.
+On some NVIDIA cards the desktop cannot use the graphics card yet and draws with the processor. Windows then move slowly and the processor is busy.
 
 To check whether you are affected:
 
@@ -93,7 +93,7 @@ Collect these before rebooting, because some buffers are cleared on restart:
 # System journal since last boot
 journalctl -b > journal.txt
 
-# Display server and compositor logs
+# Desktop logs
 cat ~/.local/state/greeter.log 2>/dev/null > greeter.log
 journalctl --user -b > user-journal.txt
 

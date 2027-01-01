@@ -33,8 +33,8 @@ Sankasi OS installs on real laptops today, but it is early development software.
 | Hardware | Status |
 | --- | --- |
 | ASUS Zenbook S14 UX5406AA (Intel Core Ultra 9 386H, 2880x1800 OLED) | Main test laptop for alpha.14; installs from a USB stick in UEFI mode |
-| Laptop with Intel UHD 620 graphics | Test machine for alpha.14; on some builds the compositor fell back to CPU drawing |
-| Desktop PC with an NVIDIA RTX 2060 (4K, 144 Hz) | Runs; the compositor may fall back to CPU drawing |
+| Laptop with Intel UHD 620 graphics | Test machine for alpha.14; on some builds movement was slower |
+| Desktop PC with an NVIDIA RTX 2060 (4K, 144 Hz) | Runs; movement can be slower |
 | Desktop PC with AMD graphics | Used to build and test; not an install report |
 
 Other hardware has not been tested yet. Tell us how it runs on yours. This list will grow as more machines are tried.

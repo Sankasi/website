@@ -72,7 +72,7 @@ The installer starts on its own. The [install guide](/docs/install) has the step
 | Hardware | Status |
 | --- | --- |
 | Dell Latitude 7300 (Intel UHD 620) | Installs and runs |
-| Desktop PC with an NVIDIA RTX 2060 | Installs and runs; the compositor may fall back to CPU drawing |
+| Desktop PC with an NVIDIA RTX 2060 | Installs and runs; movement can be slower on some cards |
 
 ## Help and feedback
 

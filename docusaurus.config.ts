@@ -35,11 +35,10 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/Sankasi/website/tree/main/',
         },
         blog: {
           blogTitle: 'Sankasi OS blog',
-          blogDescription: 'News and guides about Sankasi OS, an early alpha Linux-based desktop written mostly in Rust.',
+          blogDescription: 'News and guides about Sankasi OS, a calm operating system for your PC.',
           showReadingTime: true,
           blogSidebarTitle: 'All posts',
           blogSidebarCount: 'ALL',

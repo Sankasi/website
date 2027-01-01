@@ -18,7 +18,7 @@ function Hero(): ReactNode {
             A calmer desktop.
           </Heading>
           <p className={styles.heroBody}>
-            Sankasi OS is a Linux-based operating system with its own desktop and core apps. Simple by design, with one
+            Sankasi OS is an operating system with its own desktop and apps. Simple by design, with one
             clear way to do each thing.
           </p>
           <div className={styles.actions}>
@@ -118,7 +118,7 @@ function Trademarks(): ReactNode {
             Built with care.
           </Heading>
           <p className="sk-body">
-            Sankasi’s compositor, shell and core apps are written mostly in Rust. Every alpha is free to try.
+            The desktop and the core apps are our own work, made to feel like one. Every alpha is free to try.
           </p>
           <p className={styles.fine}>
             The Sankasi name and logo are trademarks. See the <Link to="/docs/trademark">trademark policy</Link> and{' '}
@@ -154,8 +154,8 @@ function BuildStatus(): ReactNode {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="Calm Linux desktop operating system"
-      description="Sankasi OS is a Linux-based operating system with its own desktop and core apps, written mostly in Rust. In early development.">
+      title="A calmer desktop"
+      description="Sankasi OS is a calm operating system for your PC, with its own desktop and apps. In early development.">
       <Hero />
       <main>
         <Features />

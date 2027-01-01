@@ -75,7 +75,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 - Installs on real laptops
 - A graphical installer with disk, time zone and Wi-Fi setup
 - A login screen with Wi-Fi
-- Its own Rust Wayland compositor, with frosted-glass windows, animations and hover effects
+- Its own desktop, with frosted-glass windows, animations and hover effects
 - A top bar with launcher, notifications, calendar and quick settings
 
 
@@ -141,7 +141,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 - Installs on real laptops
 - A graphical installer with disk, time zone and Wi-Fi setup
 - A login screen with Wi-Fi
-- Its own Rust Wayland compositor, with frosted-glass windows, animations and hover effects
+- Its own desktop, with frosted-glass windows, animations and hover effects
 - A top bar with launcher, notifications, calendar and quick settings
 
 
@@ -152,7 +152,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 - Installs on real laptops
 - A graphical installer with disk, time zone and Wi-Fi setup
 - A login screen with Wi-Fi
-- Its own Rust Wayland compositor, with frosted-glass windows, animations and hover effects
+- Its own desktop, with frosted-glass windows, animations and hover effects
 - A top bar with launcher, notifications, calendar and quick settings
 
 
@@ -163,7 +163,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 - New 4K wave wallpapers, bright by default
 - Liquid Glass blur for the top bar and window frames
 - Glass windows for Settings, Files, Store, Calendar, Music and more
-- Laptop flicker fixed: only one compositor runs after login
+- Laptop flicker fixed: the desktop starts only once after login
 
 
 ## Sankasi OS 0.1.0 Alpha 4
@@ -173,7 +173,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 - Installs on real laptops
 - A graphical installer with disk, time zone and Wi-Fi setup
 - A login screen with Wi-Fi
-- Its own Rust Wayland compositor, with frosted-glass windows, animations and hover effects
+- Its own desktop, with frosted-glass windows, animations and hover effects
 - A top bar with launcher, notifications, calendar and quick settings
 
 
@@ -203,7 +203,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 
 5 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.1) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso)
 
-- First public alpha: a calm Wayland desktop with frosted-glass windows
+- First public alpha: a calm desktop with frosted-glass windows
 - Simple installer, light and dark themes, Wi-Fi at login
 - Own apps: Files, Music, Photos, Store, Terminal, Settings and more
 - Apache-2.0, Debian 13 base

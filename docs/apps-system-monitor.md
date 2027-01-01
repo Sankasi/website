@@ -35,4 +35,4 @@ System Monitor shows live CPU, memory, disk and network usage with a list of run
 
 ## Permissions
 
-Ending a process that belongs to another user needs administrator approval, which System Monitor asks for with a polkit prompt. Ending a critical system process, such as the compositor, shows a warning that names what will stop working first. Watching usage needs no special permissions.
+Ending a process that belongs to another user needs administrator approval, which System Monitor asks for with a polkit prompt. Ending a critical system process, such as the desktop itself, shows a warning that names what will stop working first. Watching usage needs no special permissions.
