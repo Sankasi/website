@@ -35,6 +35,8 @@ gpg --verify SHA256SUMS.asc SHA256SUMS
 
 If the checksum or signature does not match, delete the ISO and download it again.
 
+To verify the signature you need the signing key first. [How to check an ISO download](/blog/check-iso-download-sha256-gpg) shows how to import it and what a good result looks like.
+
 ## Install in a virtual machine
 
 1. Create a new 64-bit Linux VM with **UEFI firmware**, at least **4 GB RAM** and a **32 GB disk**.
