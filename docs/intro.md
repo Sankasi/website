@@ -2,12 +2,12 @@
 sidebar_position: 1
 title: Introduction
 slug: /intro
-description: "What Sankasi OS is: an early alpha of a calm, simple operating system for your PC."
+description: "What Sankasi OS is: an early alpha of a beautifully simple operating system for your PC."
 ---
 
 # Introduction
 
-Sankasi OS is a calm, simple desktop operating system.
+Sankasi OS is a beautifully simple operating system for your PC.
 
 It has its own desktop and its own apps, made to belong together. It aims to feel quiet and familiar: one clear way to do each thing, frosted-glass windows, and nothing in your way.
 
@@ -22,7 +22,7 @@ Sankasi OS is in **early development**.
 ## What makes it different
 
 - **Its own desktop.** The desktop and the core apps are made for Sankasi OS, so they look and behave alike.
-- **Calm and simple.** The design favours a small number of clear choices over many settings.
+- **Clear and simple.** The design favours a small number of clear choices over many settings.
 
 ## Next steps
 

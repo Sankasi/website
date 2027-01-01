@@ -12,7 +12,7 @@ Sankasi OS is a new operating system for your PC, with its own desktop and its o
 
 ## What is Sankasi OS?
 
-The desktop and the core apps are made for Sankasi OS, so they look and behave alike. The aim is a calm, familiar desktop with one clear way to do each thing.
+The desktop and the core apps are made for Sankasi OS, so they look and behave alike. The aim is a clear, familiar desktop with one clear way to do each thing.
 
 The apps include [Files](/docs/apps/files), [Settings](/docs/apps/settings), an [App Store](/docs/apps/store), [Terminal](/docs/apps/terminal), a [Text Editor](/docs/apps/text-editor), [Calendar](/docs/apps/calendar), [Photos](/docs/apps/photos), [Music](/docs/apps/music) and [System Monitor](/docs/apps/system-monitor). You can see how it looks on the [screenshots page](/screenshots).
 

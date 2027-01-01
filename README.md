@@ -2,7 +2,7 @@
 
 # Sankasi OS website
 
-The public website for [Sankasi OS](https://sankasi.com), a calm, simple desktop operating system. Built with [Docusaurus](https://docusaurus.io/).
+The public website for [Sankasi OS](https://sankasi.com), a beautifully simple operating system.
 
 ## Develop
 

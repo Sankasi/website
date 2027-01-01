@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Sankasi OS',
-  tagline: 'A calm, simple desktop operating system.',
+  tagline: 'Brilliantly simple.',
   favicon: 'img/favicon.png',
 
   future: {
@@ -38,7 +38,7 @@ const config: Config = {
         },
         blog: {
           blogTitle: 'Sankasi OS blog',
-          blogDescription: 'News and guides about Sankasi OS, a calm operating system for your PC.',
+          blogDescription: 'News and guides about Sankasi OS, a beautifully simple operating system for your PC.',
           showReadingTime: true,
           blogSidebarTitle: 'All posts',
           blogSidebarCount: 'ALL',

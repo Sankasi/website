@@ -1,14 +1,14 @@
 ---
 sidebar_position: 5
 title: FAQ
-description: Answers about Sankasi OS, a calm desktop operating system in early development. Who makes it, what it runs on, how to download, install and update it.
+description: Answers about Sankasi OS, a beautifully simple operating system in early development. Who makes it, what it runs on, how to download, install and update it.
 ---
 
 # FAQ
 
 ## What is Sankasi OS?
 
-A calm, simple desktop operating system. It has its own desktop and its own apps, made to belong together.
+A beautifully simple operating system for your PC. It has its own desktop and its own apps, made to belong together.
 
 ## Who makes it?
 

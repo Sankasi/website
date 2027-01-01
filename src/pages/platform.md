@@ -3,7 +3,7 @@ title: Platform
 description: Sankasi Platform brings customers, sales, invoices, stock and staff of a small business together in one place. In development.
 ---
 
-# Your whole business. One calm place.
+# Your whole business. One clear view.
 
 <div className="sk-note">
 

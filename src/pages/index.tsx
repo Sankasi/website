@@ -15,7 +15,7 @@ function Hero(): ReactNode {
       <div className="sk-container">
         <div className={styles.heroText}>
           <Heading as="h1" className="sk-display">
-            A calmer desktop.
+            Brilliantly simple.
           </Heading>
           <p className={styles.heroBody}>
             Sankasi OS is an operating system with its own desktop and apps. Simple by design, with one
@@ -154,8 +154,8 @@ function BuildStatus(): ReactNode {
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="A calmer desktop"
-      description="Sankasi OS is a calm operating system for your PC, with its own desktop and apps. In early development.">
+      title="Brilliantly simple"
+      description="Sankasi OS is a brilliantly simple operating system for your PC, with its own desktop and apps. In early development.">
       <Hero />
       <main>
         <Features />

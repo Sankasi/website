@@ -17,7 +17,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 - On a laptop with a USB audio device the desktop no longer stops every second.
 - Firefox has one title row; the Remmina icon shows correctly in the tray; Bluetooth rests when nothing changes.
 - A closing window leaves no black pieces behind; Terminal letters have their normal size again.
-- Please try: clear-glass Dock, one-panel app menu, calmer wallpaper change, better Search, print window fit. The release notes list them.
+- Please try: clear-glass Dock, one-panel app menu, smoother wallpaper change, better Search, print window fit. The release notes list them.
 - Known: Chrome scrolls below 120 pictures a second; a wallpaper change or the first app start can make a short stop; two monitors on two graphics chips: only one works; side by side windows are not in; four graphics checks failed.
 
 ## Sankasi OS 0.1.0 Alpha 16
@@ -182,7 +182,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 7 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.3) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.3/sankasi-os-0.1.0-alpha.3-amd64.iso)
 
 - Fixed a desktop flicker on some laptops
-- Calmer top bar, lock screen and user picker
+- Clearer top bar, lock screen and user picker
 - Clearer Welcome setup: readable steps, privacy and keyboard previews
 - Installer: safer disk selection, readable text and a visible time zone
 - Settings, App Store, Terminal and Clock polish
@@ -203,7 +203,7 @@ Every Sankasi OS release so far, newest first. Every release is a pre-release: a
 
 5 December 2026 - [release notes](https://github.com/Sankasi/sankasi-os/releases/tag/v0.1.0-alpha.1) - [download the ISO](https://github.com/Sankasi/sankasi-os/releases/download/v0.1.0-alpha.1/sankasi-os-0.1.0-alpha.1-amd64.iso)
 
-- First public alpha: a calm desktop with frosted-glass windows
+- First public alpha: a desktop with frosted-glass windows
 - Simple installer, light and dark themes, Wi-Fi at login
 - Own apps: Files, Music, Photos, Store, Terminal, Settings and more
 - Apache-2.0, Debian 13 base
