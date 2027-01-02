@@ -50,7 +50,42 @@ const config: Config = {
     ],
   ],
 
-  headTags: [{tagName: 'link', attributes: {rel: 'me', href: 'https://mastodon.social/@sankasi'}}],
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'me', href: 'https://mastodon.social/@sankasi'}},
+    // Structured data: tells search engines the site's name and which profiles are ours.
+    {
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebSite',
+            '@id': 'https://sankasi.com/#website',
+            url: 'https://sankasi.com/',
+            name: 'Sankasi OS',
+            alternateName: 'Sankasi',
+            publisher: {'@id': 'https://sankasi.com/#brand'},
+          },
+          {
+            '@type': 'Organization',
+            '@id': 'https://sankasi.com/#brand',
+            name: 'Sankasi OS',
+            url: 'https://sankasi.com/',
+            logo: 'https://sankasi.com/img/logo-256.png',
+            sameAs: [
+              'https://github.com/Sankasi',
+              'https://x.com/sankasihq',
+              'https://bsky.app/profile/sankasi.com',
+              'https://mastodon.social/@sankasi',
+              'https://www.youtube.com/@sankasihq',
+              'https://www.reddit.com/user/sankasihq/',
+            ],
+          },
+        ],
+      }),
+    },
+  ],
   themeConfig: {
     image: 'img/sankasi-social.png',
     colorMode: {
